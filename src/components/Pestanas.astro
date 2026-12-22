@@ -11,7 +11,8 @@ const { idioma, activa } = Astro.props;
 const tx = t(idioma);
 ---
 
-<nav class="pestanas contenedor" aria-label={tx.navCalculadoras}>
+<nav class="pestanas contenedor" aria-labelledby={`pestanas-titulo-${activa}`}>
+  <p class="pestanas-titulo" id={`pestanas-titulo-${activa}`}>{tx.pestanasTitulo}</p>
   <ul>
     {
       CALCULADORAS.map((c) => (

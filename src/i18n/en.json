@@ -5,7 +5,7 @@
   "ogLocale": "en_US",
   "nombre": "English",
   "corto": "EN",
-  "lema": "Find your best times to sleep, and wake up feeling lighter.",
+  "lema": "Work out your sleep cycles in seconds.",
   "saltar": "Skip to content",
   "inicio": "Home",
   "navCalculadoras": "Calculators",
@@ -102,6 +102,12 @@
       "May the night be gentle with you.",
       "Tomorrow is another day; for now, rest."
     ],
+    "despedidasSiesta": [
+      "Enjoy your little rest.",
+      "A short pause, and back with calm.",
+      "Rest a while; the rest of the day can wait.",
+      "May you wake up with a clear head."
+    ],
     "cambiar": "Change my details",
     "nueva": "Start over",
     "compartir": "Share",
@@ -153,7 +159,8 @@
     "aviso": "An ad may play before the video.",
     "reproducir": "Play “{titulo}”",
     "duracion": "{x} min",
-    "canal": "Channel: {canal}"
+    "canal": "Channel: {canal}",
+    "boton": "Play"
   },
   "tipos": {
     "yoga-nidra": "Yoga nidra",
@@ -166,7 +173,8 @@
     "metaDescripcion": "Guided meditations, body scans and ambient sounds for sleep, chosen with care. They only load when you tap them.",
     "titulo": "Meditations and sounds",
     "intro": "Meditations, body scans of about 15 minutes and ambient sounds we chose with care. Each video only loads when you tap it, from the version of YouTube that doesn’t use cookies.",
-    "vacio": "We’re calmly choosing the first meditations and sounds. Come back soon."
+    "vacio": "We’re calmly choosing the first meditations and sounds. Come back soon.",
+    "indice": "On this page"
   },
   "error404": {
     "metaTitulo": "Page not found | cuánto dormir",
@@ -210,11 +218,6 @@
   "fechas": {
     "locale": "en-US"
   },
-  "definicion": {
-    "silabas": "cuán·to dor·mir",
-    "categoria": "Sp. phr.",
-    "texto": "“How much to sleep.” The hours that let you wake up feeling lighter."
-  },
   "navMenu": "Main menu",
   "antetitulos": {
     "despertar": "Sleep cycle calculator",
@@ -244,5 +247,6 @@
     "calculadoras": "Calculators",
     "aprende": "Learn",
     "clarionida": "Clariónida"
-  }
+  },
+  "pestanasTitulo": "What would you like to calculate?"
 }

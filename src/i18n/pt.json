@@ -5,7 +5,7 @@
   "ogLocale": "pt_BR",
   "nombre": "Português",
   "corto": "PT",
-  "lema": "Calcule seus horários para dormir e acordar com mais leveza.",
+  "lema": "Calcule seus ciclos de sono em segundos.",
   "saltar": "Pular para o conteúdo",
   "inicio": "Início",
   "navCalculadoras": "Calculadoras",
@@ -102,6 +102,12 @@
       "Que a noite seja gentil com você.",
       "Amanhã é outro dia; por agora, descanse."
     ],
+    "despedidasSiesta": [
+      "Aproveite o seu descanso.",
+      "Uma pausa curta, e de volta com calma.",
+      "Descanse um pouquinho; o resto do dia pode esperar.",
+      "Que você acorde com a mente leve."
+    ],
     "cambiar": "Mudar meus dados",
     "nueva": "Nova consulta",
     "compartir": "Compartilhar",
@@ -153,7 +159,8 @@
     "aviso": "Pode aparecer um anúncio antes do vídeo.",
     "reproducir": "Reproduzir “{titulo}”",
     "duracion": "{x} min",
-    "canal": "Canal: {canal}"
+    "canal": "Canal: {canal}",
+    "boton": "Reproduzir"
   },
   "tipos": {
     "yoga-nidra": "Yoga nidra",
@@ -166,7 +173,8 @@
     "metaDescripcion": "Meditações guiadas, escaneamentos corporais e sons de ambiente para dormir, escolhidos com carinho. Só carregam quando você toca neles.",
     "titulo": "Meditações e sons",
     "intro": "Meditações, escaneamentos corporais de cerca de 15 minutos e sons de ambiente que escolhemos com carinho. Cada vídeo só carrega quando você toca nele, pela versão do YouTube que não usa cookies.",
-    "vacio": "Estamos escolhendo com calma as primeiras meditações e sons. Volte em breve."
+    "vacio": "Estamos escolhendo com calma as primeiras meditações e sons. Volte em breve.",
+    "indice": "Nesta página"
   },
   "error404": {
     "metaTitulo": "Página não encontrada | cuánto dormir",
@@ -210,11 +218,6 @@
   "fechas": {
     "locale": "pt-BR"
   },
-  "definicion": {
-    "silabas": "cuán·to dor·mir",
-    "categoria": "loc. esp.",
-    "texto": "“Quanto dormir.” As horas que deixam você acordar com mais leveza."
-  },
   "navMenu": "Menu principal",
   "antetitulos": {
     "despertar": "Calculadora de ciclos de sono",
@@ -244,5 +247,6 @@
     "calculadoras": "Calculadoras",
     "aprende": "Aprenda",
     "clarionida": "Clariónida"
-  }
+  },
+  "pestanasTitulo": "O que você quer calcular?"
 }
