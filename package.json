@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "cuánto dormir: calculadora de ciclos de sueño en español, inglés y portugués.",
+  "license": "MIT",
   "scripts": {
     "marca": "node scripts/generar-marca.mjs",
     "dev": "npm run marca && astro dev",

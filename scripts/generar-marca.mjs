@@ -4,8 +4,8 @@
 //   public/apple-touch-icon.png  180 px
 //   public/icon-192.png, icon-512.png, icon-maskable-512.png
 //   public/og-image.png          1200 × 630, para cuando se comparte un enlace
-// Se ejecuta solo antes de cada compilación (npm run build). No hace falta
-// exportar nada a mano.
+// Se ejecuta antes de cada compilación (npm run build y npm run dev).
+// Los PNG e ICO generados están en .gitignore.
 import { readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';

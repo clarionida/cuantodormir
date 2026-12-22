@@ -1,5 +1,5 @@
-// Revisa el sitio compilado (dist/) antes de publicarlo. Si algo falla, la
-// publicación se detiene y GitHub te muestra el motivo en la pestaña Actions.
+// Revisa el sitio compilado (dist/) después de `astro build`. Si algo falla,
+// termina con código 1 (y el despliegue se detiene) y lista los problemas.
 //  · JavaScript ≤ 30 KB y CSS ≤ 25 KB, comprimidos.
 //  · Los borradores (revisado: false) llevan noindex y no están en el sitemap.
 //  · hreflang recíproco entre idiomas.

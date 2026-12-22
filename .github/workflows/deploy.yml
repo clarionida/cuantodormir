@@ -1,8 +1,8 @@
-# Publica el sitio en GitHub Pages cada vez que se guarda un cambio en main.
-# 1) Pruebas: comprueba que la calculadora da los resultados esperados.
-# 2) Compilar: genera el sitio con la acción oficial de Astro y lo revisa.
-# 3) Publicar: lo sube a GitHub Pages.
-# 4) Avisar a Bing (IndexNow), solo si lo activaste en src/config/sitio.ts.
+# Despliegue en GitHub Pages con cada push a main.
+# 1) Pruebas: Vitest (núcleo de cálculo y textos de la interfaz).
+# 2) Compilar: acción oficial de Astro; incluye scripts/verificar-build.mjs.
+# 3) Publicar: actions/deploy-pages.
+# 4) IndexNow: solo si indexNow.activo es true en src/config/sitio.ts.
 name: Publicar en GitHub Pages
 
 on:

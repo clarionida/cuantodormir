@@ -1,6 +1,7 @@
 # Perguntas frequentes em português do Brasil.
-# Cada pergunta tem "pregunta" e "respuesta". Na resposta você pode usar
-# links assim: [texto](https://…) e separar parágrafos com uma linha em branco.
+# Formato: lista de { pregunta, respuesta }. A resposta aceita Markdown mínimo
+# (links [texto](url), **negrito** e parágrafos separados por uma linha em branco;
+# ver src/lib/texto.ts).
 preguntas:
   - pregunta: "Por que a calculadora usa ciclos de 90 minutos?"
     respuesta: |
