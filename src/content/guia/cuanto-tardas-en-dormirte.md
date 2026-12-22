@@ -1,5 +1,6 @@
 ---
 titulo: "¿Cuánto tardas en dormirte? Lo habitual y cuándo prestarle atención"
+tituloSeo: "¿Cuánto tardas en dormirte? Lo habitual y las señales"
 descripcion: "Lo habitual es tardar unos minutos en dormirte. Te contamos por qué la calculadora suma ese tiempo, cómo cambiarlo y cuándo platicarlo."
 publicado: 2026-11-24
 actualizado: 2026-12-22
@@ -24,7 +25,7 @@ No es un número fijo. Puede cambiar según cómo fue tu día, cuánto sueño tr
 
 ## Lo habitual, y lo que puede ser una señal
 
-En la calculadora usamos una referencia sencilla, que todavía no tiene una fuente asignada:
+En la calculadora usamos una referencia sencilla, a modo de guía:
 
 - La mayoría de las personas tarda entre 10 y 20 minutos en dormirse.
 - Dormirse en menos de 5 minutos puede ser señal de mucho cansancio.

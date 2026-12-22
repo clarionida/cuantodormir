@@ -5,21 +5,18 @@
   "ogLocale": "es_LA",
   "nombre": "Español",
   "corto": "ES",
-
   "lema": "Calcula tus horas para dormir y despertar con más ligereza.",
   "saltar": "Saltar al contenido",
   "inicio": "Inicio",
   "navCalculadoras": "Calculadoras",
   "navIdioma": "Idioma",
   "irAlInicio": "cuánto dormir, ir al inicio",
-
   "pestanas": {
     "despertar": "Despertar a las…",
     "ahora": "Dormir ahora",
     "acostarse": "Dormir a las…",
     "siesta": "Siesta"
   },
-
   "calculadoras": {
     "despertar": {
       "metaTitulo": "cuánto dormir: calculadora de ciclos de sueño",
@@ -56,13 +53,11 @@
       "nombreApp": "Calculadora de siesta"
     }
   },
-
   "rueda": {
     "hora": "Hora",
     "minutos": "Minutos",
     "periodo": "a. m. o p. m."
   },
-
   "latencia": {
     "etiqueta": "¿Cuánto tardas en dormirte?",
     "columna": "Minutos para dormirte",
@@ -71,23 +66,21 @@
     "nota": "En promedio, unos 15 minutos.",
     "info": "La mayoría de las personas tarda entre 10 y 20 minutos en dormirse. Menos de 5 minutos puede ser señal de mucho cansancio, y más de 30 minutos de forma habitual puede indicar dificultad para conciliar el sueño.",
     "infoBoton": "Más información sobre cuánto se tarda en dormirse",
-    "cerrar": "Cerrar"
+    "cerrar": "Cerrar",
+    "valorTextoUno": "1 minuto"
   },
-
   "ajuste": {
     "enlace": "Ajustar mi ciclo",
     "explica": "Si sueles despertar con pesadez aunque calcules bien, prueba con un ciclo un poco más largo.",
     "etiqueta": "Duración de tu ciclo",
     "restablecer": "Volver a 90 min"
   },
-
   "calcular": "Calcular",
   "relojPlural": "Ahora son las {hora}.",
   "relojSingular": "Ahora es la {hora}.",
   "calculadoPlural": "Calculado a las {hora}.",
   "calculadoSingular": "Calculado a la {hora}.",
   "sinJs": "La calculadora necesita JavaScript para funcionar. Mientras tanto, más abajo tienes una tabla con horas ya calculadas.",
-
   "resultados": {
     "ciclos": "{n} ciclos · {duracion} de sueño",
     "ciclo": "1 ciclo · {duracion} de sueño",
@@ -117,9 +110,9 @@
     "recalcular": "Recalcular con la hora de ahora",
     "acompanarte": "Para acompañarte",
     "acompanarteIntro": "Si te ayuda a soltar el día, aquí tienes una práctica guiada de la misma duración.",
-    "paraSiesta": "Para la siesta de {x} min"
+    "paraSiesta": "Para la siesta de {x} min",
+    "notaLatenciaUno": "Ya sumamos el minuto que tardas en dormirte."
   },
-
   "ejemplos": {
     "titulo": "Ejemplo ya calculado",
     "notaLatencia": "Con 15 minutos para dormirte y ciclos de 90 minutos.",
@@ -132,7 +125,6 @@
     "ciclosColumna": "{n} ciclos ({duracion})",
     "siestaMinColumna": "{x} min"
   },
-
   "pie": {
     "aviso": "Una guía amable, no un consejo médico. Si dormir te cuesta seguido, vale la pena platicarlo con un profesional de la salud.",
     "credito": "Hecho con cariño por Clariónida",
@@ -145,58 +137,49 @@
     "instalarAndroid": "En Android: abre el sitio en Chrome, toca el menú ⋮ y luego «Agregar a la pantalla principal» o «Instalar app».",
     "instalarNota": "Así la tienes a un toque, y funciona aunque no tengas internet."
   },
-
   "donacion": {
     "texto": "¿Te ayudó a descansar? Este rincón es gratuito y sin anuncios. Si te nace, puedes invitarme un té.",
     "boton": "Invitar un té"
   },
-
   "menu": {
     "guia": "Guía",
     "preguntas": "Preguntas frecuentes",
     "metodo": "Cómo calculamos",
     "acerca": "Acerca",
     "privacidad": "Privacidad",
-    "paraDormir": "Para dormir"
+    "paraDormir": "Meditaciones y sonidos"
   },
-
   "video": {
     "aviso": "Puede aparecer un anuncio antes del video.",
     "reproducir": "Reproducir «{titulo}»",
     "duracion": "{x} min",
     "canal": "Canal: {canal}"
   },
-
   "tipos": {
     "yoga-nidra": "Yoga nidra",
     "meditacion": "Meditaciones",
     "escaneo-corporal": "Escaneos corporales",
     "ambiente": "Sonidos de ambiente"
   },
-
   "paraDormir": {
     "metaTitulo": "Meditaciones y sonidos para dormir | cuánto dormir",
     "metaDescripcion": "Meditaciones guiadas, escaneos corporales y sonidos de ambiente para dormir, elegidos con cariño. Solo cargan cuando tú los tocas.",
-    "titulo": "Para dormir",
+    "titulo": "Meditaciones y sonidos",
     "intro": "Meditaciones, escaneos corporales de unos 15 minutos y sonidos de ambiente que elegimos con cariño. Cada video carga solo cuando lo tocas, desde la versión de YouTube que no usa cookies.",
     "vacio": "Estamos eligiendo con calma las primeras meditaciones y sonidos. Vuelve pronto."
   },
-
   "error404": {
     "metaTitulo": "Página no encontrada | cuánto dormir",
     "titulo": "Esta página se quedó dormida.",
     "texto": "Puede que el enlace haya cambiado. Te acompañamos de vuelta.",
     "volver": "Volver al inicio"
   },
-
   "sinConexion": "Estás sin internet, pero la calculadora sigue funcionando.",
-
   "sugerencia": {
     "texto": "Esta página también está en español",
     "cambiar": "Cambiar",
     "cerrar": "Cerrar"
   },
-
   "guia": {
     "metaTitulo": "Guía del buen dormir | cuánto dormir",
     "metaDescripcion": "Artículos breves y honestos sobre ciclos de sueño, siestas, cafeína y descanso, con sus fuentes científicas a la vista.",
@@ -217,7 +200,6 @@
     "migas": "Migas de pan",
     "otros": "Sigue leyendo"
   },
-
   "paginasMeta": {
     "preguntas": {
       "metaTitulo": "Preguntas frecuentes sobre ciclos de sueño | cuánto dormir",
@@ -225,8 +207,42 @@
       "titulo": "Preguntas frecuentes"
     }
   },
-
   "fechas": {
     "locale": "es-MX"
+  },
+  "definicion": {
+    "silabas": "cuán·to dor·mir",
+    "categoria": "loc.",
+    "texto": "Las horas que te dejan despertar con ligereza."
+  },
+  "navMenu": "Menú principal",
+  "antetitulos": {
+    "despertar": "Calculadora de ciclos de sueño",
+    "ahora": "Calculadora: si me duermo ahora",
+    "acostarse": "Calculadora: hora de despertar",
+    "siesta": "Calculadora de siesta"
+  },
+  "menuCorto": {
+    "calculadora": "Calculadora",
+    "meditaciones": "Meditaciones",
+    "guia": "Guía",
+    "preguntas": "Preguntas"
+  },
+  "meditacion": {
+    "antetitulo": "Para soltar el día",
+    "titulo": "Meditaciones y sonidos para dormir",
+    "texto": "Yoga nidra, meditaciones guiadas, escaneos corporales y sonidos de lluvia para acompañarte.",
+    "enlace": "Escuchar"
+  },
+  "relacionados": {
+    "guia": "De la guía",
+    "preguntas": "Preguntas frecuentes",
+    "todaGuia": "Toda la guía",
+    "todasPreguntas": "Todas las preguntas"
+  },
+  "columnas": {
+    "calculadoras": "Calculadoras",
+    "aprende": "Aprende",
+    "clarionida": "Clariónida"
   }
 }

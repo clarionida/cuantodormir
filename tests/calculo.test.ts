@@ -8,6 +8,7 @@ import {
   horasParaDespertar,
   leerHora,
   proximaVez,
+  numeroValido,
   ultimaVez,
   alMinuto,
 } from '../src/lib/calculo';
@@ -201,6 +202,17 @@ describe('Formatos por idioma', () => {
       'Ahora son las 11:42 p. m.',
     );
     expect(rellenar('It’s {hora} right now.', { hora: '11:42 PM' })).toBe('It’s 11:42 PM right now.');
+  });
+
+  it('Números de la URL: inválidos o fuera de rango usan el valor por defecto', () => {
+    expect(numeroValido('20', 1, 120, 15)).toBe(20);
+    expect(numeroValido('abc', 1, 120, 15)).toBe(15);
+    expect(numeroValido('', 1, 120, 15)).toBe(15);
+    expect(numeroValido(null, 1, 120, 15)).toBe(15);
+    expect(numeroValido('0', 1, 120, 15)).toBe(15);
+    expect(numeroValido('500', 1, 120, 15)).toBe(15);
+    expect(numeroValido('xyz', 80, 110, 90)).toBe(90);
+    expect(numeroValido('96', 80, 110, 90)).toBe(96);
   });
 
   it('Lee horas de la URL', () => {

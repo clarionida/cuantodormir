@@ -17,18 +17,19 @@ const require = createRequire(import.meta.url);
 const raiz = fileURLToPath(new URL('..', import.meta.url));
 const publico = (archivo) => `${raiz}public/${archivo}`;
 
-const FONDO = '#0E1530';
-const ACENTO = '#E2C27D';
-const TEXTO = '#E7E2D6';
-const TEXTO_SUAVE = '#A9AEC4';
-const LAVANDA = '#A89BD8';
+const FONDO = '#0F1915';
+const ACENTO = '#E2D86C';
+const TEXTO = '#ECEADF';
+const TEXTO_SUAVE = '#AAB6AE';
+const NIEBLA = '#9CC3D2';
+const LINEA = '#2C3D35';
 
-// Fuente de los títulos (Newsreader), desde npm.
-const rutaFuente = require.resolve('@fontsource/newsreader/files/newsreader-latin-400-normal.woff');
+// Fuente de los títulos (Instrument Serif), desde npm.
+const rutaFuente = require.resolve('@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff');
 const buffer = await readFile(rutaFuente);
 const fuente = opentype.parse(buffer.buffer.slice(buffer.byteOffset, buffer.byteOffset + buffer.byteLength));
 
-/** Convierte un texto en un trazo SVG con Newsreader. */
+/** Convierte un texto en un trazo SVG con Instrument Serif. */
 function textoEnTrazo(texto, x, y, tamano) {
   const trazo = fuente.getPath(texto, x, y, tamano);
   return { d: trazo.toPathData(2), ancho: fuente.getAdvanceWidth(texto, tamano) };
@@ -76,51 +77,54 @@ async function ico(svg, archivo) {
 // ── Logo con nombre ──────────────────────────────────────────────────────────
 function logoSvg() {
   const alto = 48;
-  const nombre = textoEnTrazo('cuánto dormir', 58, 33, 30);
-  const ancho = Math.ceil(58 + nombre.ancho + 4);
+  const nombre = textoEnTrazo('cuánto dormir', 56, 35, 36);
+  const ancho = Math.ceil(56 + nombre.ancho + 4);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${ancho}" height="${alto}" viewBox="0 0 ${ancho} ${alto}" role="img" aria-label="cuánto dormir">` +
     `<g transform="translate(4 4) scale(1.25)">${simboloSvg(ACENTO)}</g>` +
-    `<path d="${nombre.d}" fill="${ACENTO}"/>` +
+    `<path d="${nombre.d}" fill="${TEXTO}"/>` +
     `</svg>\n`
   );
 }
 
 // ── Imagen para compartir (1200 × 630) ──────────────────────────────────────
-function estrellas(ancho, alto, cantidad, semilla = 7) {
-  // Generador pseudoaleatorio fijo: las estrellas siempre quedan en el mismo lugar.
+// Bosque de noche con algunas luciérnagas: puntos cálidos con un halo suave.
+function luciernagas(ancho, alto, cantidad, semilla = 11) {
+  // Generador pseudoaleatorio fijo: siempre quedan en el mismo lugar.
   let s = semilla;
   const azar = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
   let salida = '';
   for (let i = 0; i < cantidad; i++) {
     const x = (azar() * ancho).toFixed(1);
-    const y = (azar() * alto).toFixed(1);
-    const r = (0.6 + azar() * 1.1).toFixed(2);
-    const o = (0.25 + azar() * 0.5).toFixed(2);
-    salida += `<circle cx="${x}" cy="${y}" r="${r}" fill="${TEXTO}" opacity="${o}"/>`;
+    const y = (alto * 0.35 + azar() * alto * 0.65).toFixed(1);
+    const r = (1.2 + azar() * 1.6).toFixed(2);
+    const o = (0.35 + azar() * 0.5).toFixed(2);
+    salida += `<circle cx="${x}" cy="${y}" r="${(r * 5).toFixed(1)}" fill="url(#halo)" opacity="${o}"/>`;
+    salida += `<circle cx="${x}" cy="${y}" r="${r}" fill="${ACENTO}" opacity="${o}"/>`;
   }
   return salida;
 }
 
 function ogSvg() {
-  const nombre = textoEnTrazo('cuánto dormir', 0, 0, 104);
-  const lema1 = textoEnTrazo('Calcula tus horas para dormir', 0, 0, 44);
-  const lema2 = textoEnTrazo('y despertar con más ligereza.', 0, 0, 44);
-  const centro = (ancho) => (1200 - ancho) / 2;
+  const nombre = textoEnTrazo('cuánto dormir', 0, 0, 132);
+  const silabas = textoEnTrazo('cuán·to dor·mir', 0, 0, 34);
+  const lema1 = textoEnTrazo('Las horas que te dejan', 0, 0, 50);
+  const lema2 = textoEnTrazo('despertar con ligereza.', 0, 0, 50);
+  const x = 110;
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">` +
       `<defs>` +
-      `<radialGradient id="neb" cx="0.72" cy="0.12" r="0.9"><stop offset="0" stop-color="#26306A"/><stop offset="0.55" stop-color="#151E3F"/><stop offset="1" stop-color="${FONDO}"/></radialGradient>` +
-      `<radialGradient id="vel" cx="0.25" cy="0.85" r="0.6"><stop offset="0" stop-color="${LAVANDA}" stop-opacity="0.14"/><stop offset="1" stop-color="${LAVANDA}" stop-opacity="0"/></radialGradient>` +
+      `<radialGradient id="claro" cx="0.78" cy="0.05" r="0.85"><stop offset="0" stop-color="#1F3329"/><stop offset="0.6" stop-color="#132019"/><stop offset="1" stop-color="${FONDO}"/></radialGradient>` +
+      `<radialGradient id="halo"><stop offset="0" stop-color="${ACENTO}" stop-opacity="0.45"/><stop offset="1" stop-color="${ACENTO}" stop-opacity="0"/></radialGradient>` +
       `</defs>` +
-      `<rect width="1200" height="630" fill="url(#neb)"/>` +
-      `<rect width="1200" height="630" fill="url(#vel)"/>` +
-      estrellas(1200, 630, 70) +
-      `<rect x="40.5" y="40.5" width="1119" height="549" rx="14" fill="none" stroke="#2A3560"/>` +
-      `<g transform="translate(552 120) scale(3)">${simboloSvg(ACENTO)}</g>` +
-      `<g transform="translate(${centro(nombre.ancho)} 340)"><path d="${nombre.d}" fill="${ACENTO}"/></g>` +
-      `<g transform="translate(${centro(lema1.ancho)} 440)"><path d="${lema1.d}" fill="${TEXTO}"/></g>` +
-      `<g transform="translate(${centro(lema2.ancho)} 500)"><path d="${lema2.d}" fill="${TEXTO_SUAVE}"/></g>` +
+      `<rect width="1200" height="630" fill="url(#claro)"/>` +
+      luciernagas(1200, 630, 26) +
+      `<g transform="translate(${x} 92) scale(2.6)">${simboloSvg(ACENTO)}</g>` +
+      `<g transform="translate(${x} 318)"><path d="${nombre.d}" fill="${TEXTO}"/></g>` +
+      `<g transform="translate(${x + 4} 372)"><path d="${silabas.d}" fill="${NIEBLA}"/></g>` +
+      `<line x1="${x}" y1="410" x2="${x + 560}" y2="410" stroke="${LINEA}" stroke-width="2"/>` +
+      `<g transform="translate(${x} 475)"><path d="${lema1.d}" fill="${TEXTO}"/></g>` +
+      `<g transform="translate(${x} 535)"><path d="${lema2.d}" fill="${TEXTO_SUAVE}"/></g>` +
       `</svg>`,
   );
 }

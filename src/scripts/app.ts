@@ -51,7 +51,9 @@ function idiomaDelDispositivo(): 'en' | 'pt' | null {
   barra.lang = sugerido === 'pt' ? 'pt-BR' : 'en';
   texto.textContent = `${textos.texto} ·`;
   enlace.textContent = textos.cambiar;
-  enlace.href = destino.href;
+  // En las calculadoras, conserva los datos del cálculo (igual que el selector).
+  const conDatos = document.querySelector('[data-calculadora]') && location.search;
+  enlace.href = conDatos ? destino.pathname + location.search : destino.href;
   enlace.hreflang = destino.hreflang;
   enlace.addEventListener('click', () => guardar('idioma', sugerido));
   cerrar.setAttribute('aria-label', textos.cerrar);

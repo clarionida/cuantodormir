@@ -1,17 +1,23 @@
 ---
-// Encabezado: logo con nombre, lema y selector de idioma (ES · EN · PT).
+// Encabezado: marca, selector de idioma (ES · EN · PT), la línea de
+// diccionario (en las calculadoras) y el menú principal.
 import Simbolo from './Simbolo.astro';
 import { IDIOMAS, ruta, t, type Alternativas } from '../i18n/rutas';
 import type { Idioma } from '../lib/hora';
+import { hayAudios } from '../lib/audios';
+
+export type Seccion = 'calculadora' | 'meditaciones' | 'guia' | 'preguntas' | undefined;
 
 interface Props {
   idioma: Idioma;
   alternativas: Alternativas;
   conLema?: boolean;
+  seccion?: Seccion;
 }
-const { idioma, alternativas, conLema = true } = Astro.props;
+const { idioma, alternativas, conLema = true, seccion } = Astro.props;
 const tx = t(idioma);
 const inicio = ruta('despertar', idioma);
+const d = tx.definicion;
 
 // Si una página no existe en otro idioma (por ejemplo, un artículo que aún
 // no se traduce), el selector lleva al índice de la guía de ese idioma.
@@ -22,17 +28,21 @@ const opciones = IDIOMAS.map((i) => ({
   nombre: t(i).nombre,
   lang: t(i).htmlLang,
 }));
+
+const menu = [
+  { clave: 'calculadora', href: inicio, texto: tx.menuCorto.calculadora },
+  ...(hayAudios ? [{ clave: 'meditaciones', href: ruta('paraDormir', idioma), texto: tx.menuCorto.meditaciones }] : []),
+  { clave: 'guia', href: ruta('guia', idioma), texto: tx.menuCorto.guia },
+  { clave: 'preguntas', href: ruta('preguntas', idioma), texto: tx.menuCorto.preguntas },
+];
 ---
 
 <header class="encabezado contenedor">
   <div class="encabezado-fila">
-    <div>
-      <a class="marca" href={inicio} aria-label={tx.irAlInicio}>
-        <Simbolo />
-        <span class="marca-nombre">cuánto dormir</span>
-      </a>
-      {conLema && <p class="lema">{tx.lema}</p>}
-    </div>
+    <a class="marca" href={inicio} aria-label={tx.irAlInicio}>
+      <Simbolo />
+      <span class="marca-nombre">cuánto dormir</span>
+    </a>
     <nav class="idiomas" aria-label={tx.navIdioma}>
       <ul>
         {
@@ -54,4 +64,26 @@ const opciones = IDIOMAS.map((i) => ({
       </ul>
     </nav>
   </div>
+  {
+    conLema && (
+      <p class="definicion">
+        <span class="definicion-silabas" lang="es">{d.silabas}</span>
+        <span aria-hidden="true"> · </span>
+        <span class="definicion-cat">{d.categoria}</span> {d.texto}
+      </p>
+    )
+  }
+  <nav class="menu-principal" aria-label={tx.navMenu}>
+    <ul>
+      {
+        menu.map((m) => (
+          <li>
+            <a href={m.href} aria-current={m.clave === seccion ? 'true' : undefined}>
+              {m.texto}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
 </header>

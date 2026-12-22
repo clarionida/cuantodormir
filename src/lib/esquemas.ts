@@ -22,7 +22,7 @@ export function esquemaOrganizacion() {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: sitio.autora,
-    url: `${sitio.dominio}/acerca/`,
+    url: 'https://clarionida.com/',
     logo: `${sitio.dominio}/icon-512.png`,
     sameAs: enlacesSociales(),
   };
@@ -86,7 +86,7 @@ export function esquemaArticulo(opciones: {
     dateModified: opciones.actualizado.toISOString().slice(0, 10),
     wordCount: opciones.palabras,
     image: `${sitio.dominio}/og-image.png`,
-    author: { '@id': ORG_ID, '@type': 'Organization', name: sitio.autora, url: `${sitio.dominio}/acerca/` },
+    author: { '@id': ORG_ID, '@type': 'Organization', name: sitio.autora, url: 'https://clarionida.com/' },
     publisher: { '@id': ORG_ID },
     isPartOf: { '@id': SITIO_ID },
     citation: opciones.fuentes.map((f) =>

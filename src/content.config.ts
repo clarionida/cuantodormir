@@ -18,6 +18,8 @@ const guia = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/guia' }),
   schema: z.object({
     titulo: z.string(),
+    // Opcional: título más corto para Google (≤ 60 caracteres). El H1 sigue siendo `titulo`.
+    tituloSeo: z.string().max(60).optional(),
     descripcion: z.string().max(160),
     publicado: z.coerce.date(),
     actualizado: z.coerce.date(),
@@ -47,7 +49,14 @@ const paginas = defineCollection({
 const preguntas = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/preguntas' }),
   schema: z.object({
-    preguntas: z.array(z.object({ pregunta: z.string(), respuesta: z.string() })),
+    preguntas: z.array(
+      z.object({
+        pregunta: z.string(),
+        respuesta: z.string(),
+        // Calculadoras bajo las que se muestra esta pregunta (opcional).
+        calculadoras: z.array(z.enum(['despertar', 'ahora', 'acostarse', 'siesta'])).optional(),
+      }),
+    ),
   }),
 });
 

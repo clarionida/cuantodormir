@@ -1,5 +1,6 @@
 ---
 titulo: "Inercia del sueño: por qué a veces despiertas con la mente nublada"
+tituloSeo: "Inercia del sueño: por qué despiertas con la mente nublada"
 descripcion: "La inercia del sueño es ese rato de mente nublada al despertar. Es pasajera, y influyen el sueño profundo, el sueño previo y la hora del día."
 publicado: 2026-11-24
 actualizado: 2026-11-24
