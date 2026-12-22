@@ -48,7 +48,7 @@ Toma la hora actual de tu dispositivo, le suma el tiempo para dormirte y luego v
 
 Funciona igual que «Dormir ahora», pero tú eliges la hora de acostarte. Sirve para planear una noche con calma, antes de que llegue.
 
-### Siesta
+### Tomar una siesta
 
 Te propone cuatro duraciones: 10, 18, 25 y 90 minutos, y te muestra a qué hora sonaría la alarma con cada una. Suma a la hora actual el tiempo que tardas en dormirte y la duración de la siesta. Por ejemplo, si son las 3:00 p. m. y tardas unos 15 minutos en dormirte, la alarma de la siesta de 10 minutos sonaría a las 3:25 p. m. Las tres primeras son siestas cortas. La de 90 minutos equivale a un ciclo completo, según el promedio que usa la calculadora.
 

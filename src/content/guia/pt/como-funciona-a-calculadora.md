@@ -49,7 +49,7 @@ Pega o horário atual do seu dispositivo, soma o tempo para pegar no sono e depo
 
 Funciona igual a “Dormir agora”, mas é você quem escolhe a hora de deitar. Serve para planejar uma noite com calma, antes que ela chegue.
 
-### Soneca
+### Tirar uma soneca
 
 Sugere quatro durações: 10, 18, 25 e 90 minutos, e mostra a que horas o alarme tocaria com cada uma. Ela soma ao horário atual o tempo que você leva para pegar no sono e a duração da soneca. Por exemplo, se são 15:00 e você leva uns 15 minutos para pegar no sono, o alarme da soneca de 10 minutos tocaria às 15:25. As três primeiras são sonecas curtas. A de 90 minutos equivale a um ciclo completo, segundo a média que a calculadora usa.
 

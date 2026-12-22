@@ -16,7 +16,7 @@ As quatro abas usam a mesma fórmula, lida em direções diferentes:
 - **Acordar às…** conta de trás para frente: hora de deitar = hora de acordar − n × 90 min − latência, com n de 6 a 1. Se uma opção já passou, ela aparece mais apagada, com a etiqueta "Já passou".
 - **Dormir agora** parte da hora atual do seu dispositivo: agora + latência + n × 90 min, com n de 1 a 6.
 - **Dormir às…** parte da hora em que você pretende deitar: hora escolhida + latência + n × 90 min.
-- **Soneca** soma uma duração curta: agora + latência + 10, 18 ou 25 minutos, ou um ciclo completo de 90 minutos.
+- **Tirar uma soneca** soma uma duração curta: agora + latência + 10, 18 ou 25 minutos, ou um ciclo completo de 90 minutos.
 
 Com 15 minutos de latência, se você quer acordar às 08:00, as opções são 22:45 (6 ciclos), 00:15 (5 ciclos), 01:45, 03:15, 04:45 e 06:15.
 

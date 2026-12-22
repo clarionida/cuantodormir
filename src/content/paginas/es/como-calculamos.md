@@ -16,7 +16,7 @@ Las cuatro pestañas usan la misma fórmula, leída en distintas direcciones:
 - **Despertar a las…** cuenta hacia atrás: hora de acostarte = hora de despertar − n × 90 min − latencia, con n de 6 a 1. Si una opción ya pasó, la verás atenuada con la etiqueta "Ya pasó".
 - **Dormir ahora** parte de la hora actual de tu dispositivo: ahora + latencia + n × 90 min, con n de 1 a 6.
 - **Dormir a las…** parte de la hora en que piensas acostarte: hora elegida + latencia + n × 90 min.
-- **Siesta** suma una duración corta: ahora + latencia + 10, 18 o 25 minutos, o un ciclo completo de 90 minutos.
+- **Tomar una siesta** suma una duración corta: ahora + latencia + 10, 18 o 25 minutos, o un ciclo completo de 90 minutos.
 
 Con 15 minutos de latencia, si quieres despertar a las 8:00 a. m., las opciones son 10:45 p. m. (6 ciclos), 12:15 a. m. (5 ciclos), 1:45 a. m., 3:15 a. m., 4:45 a. m. y 6:15 a. m.
 

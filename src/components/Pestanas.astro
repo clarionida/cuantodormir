@@ -1,5 +1,7 @@
 ---
-// Las cuatro pestañas: enlaces reales entre páginas (funcionan sin JavaScript).
+// Las cuatro calculadoras: botones independientes (2 × 2 en el celular,
+// 4 en fila en pantallas anchas), cada uno con un ícono y su nombre en una
+// línea. Son enlaces reales entre páginas: funcionan sin JavaScript.
 import { CALCULADORAS, ruta, t, type Calculadora } from '../i18n/rutas';
 import type { Idioma } from '../lib/hora';
 
@@ -18,7 +20,29 @@ const tx = t(idioma);
       CALCULADORAS.map((c) => (
         <li>
           <a href={ruta(c, idioma)} data-pestana={c} aria-current={c === activa ? 'page' : undefined}>
-            {tx.pestanas[c]}
+            <svg class="pestana-icono" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              {c === 'despertar' && (
+                <>
+                  <path d="M2.5 19h19M6 19a6 6 0 0 1 12 0" />
+                  <path d="M12 5v3M4.6 9.6l2 1.8M19.4 9.6l-2 1.8" />
+                </>
+              )}
+              {c === 'ahora' && <path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.2 6.2 0 0 0 10 10Z" />}
+              {c === 'acostarse' && (
+                <>
+                  <circle cx="12" cy="12" r="8" />
+                  <path d="M12 7.5V12l3 2" />
+                </>
+              )}
+              {c === 'siesta' && (
+                <>
+                  <circle cx="9.5" cy="14.5" r="4.5" />
+                  <path d="M9.5 6.5v1.5M2.5 14.5H4M15 14.5h1.5M4.6 9.6l1.1 1.1M14.4 9.6l-1.1 1.1" />
+                  <path d="M15.5 3h5l-5 5.5h5" />
+                </>
+              )}
+            </svg>
+            <span>{tx.pestanas[c]}</span>
           </a>
         </li>
       ))
