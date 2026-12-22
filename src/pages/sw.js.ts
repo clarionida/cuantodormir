@@ -1,6 +1,8 @@
 // Service worker: guarda las páginas y recursos visitados para que la
 // calculadora funcione sin internet después de la primera visita.
-// · Páginas (HTML): primero la red; si no hay conexión, la copia guardada.
+// · Páginas (HTML): primero la red, siempre preguntando al servidor si hay una
+//   versión nueva (cache: 'no-cache'), para no mostrar un diseño viejo que el
+//   navegador tenga guardado; si no hay conexión, la copia guardada.
 // · Recursos (JS, fuentes, íconos): primero la copia guardada.
 // La versión cambia en cada compilación, así se limpian las copias viejas.
 import type { APIRoute } from 'astro';
@@ -24,7 +26,7 @@ async function guardar(urls) {
   const cache = await caches.open(CACHE);
   await Promise.all(
     urls.map((url) =>
-      fetch(url, { credentials: 'same-origin' })
+      fetch(url, { credentials: 'same-origin', cache: 'no-cache' })
         .then((respuesta) => (respuesta.ok ? cache.put(url, respuesta) : undefined))
         .catch(() => undefined),
     ),
@@ -54,8 +56,11 @@ self.addEventListener('fetch', (evento) => {
   const esPagina = request.mode === 'navigate' || (request.headers.get('accept') || '').includes('text/html');
   if (esPagina) {
     evento.respondWith(
-      fetch(request)
+      fetch(url.href, { credentials: 'same-origin', cache: 'no-cache' })
         .then((respuesta) => {
+          // Una navegación no puede responderse con una respuesta redirigida
+          // (por ejemplo /siesta → /siesta/): se le indica al navegador que vaya.
+          if (respuesta.redirected) return Response.redirect(respuesta.url, 302);
           if (respuesta.ok) {
             const copia = respuesta.clone();
             caches.open(CACHE).then((cache) => cache.put(url.pathname, copia));
