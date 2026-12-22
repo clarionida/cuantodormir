@@ -25,6 +25,7 @@ import {
   type Idioma,
 } from '../lib/hora';
 import { guardar, leer } from './almacen';
+import { mostrarInvitacion, type ReglasInvitacion } from '../lib/invitacion';
 import { iniciarBurbujas } from './burbuja';
 import { Rueda } from './rueda';
 
@@ -45,6 +46,7 @@ interface Datos {
     latenciaMax: number;
     hora: string | null;
     minutosRecalcular: number;
+    invitacion: ReglasInvitacion;
   };
   t: {
     relojPlural: string;
@@ -62,6 +64,7 @@ interface Datos {
     valorLatenciaUno: string;
     siestas: Record<string, string>;
     despedidas: string[];
+    invitacion: string;
     copiado: string;
     compartirTitulo: string;
     titulo: string;
@@ -98,6 +101,8 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
   const despedida = $<HTMLElement>('[data-despedida]')!;
   const calculado = $<HTMLElement>('[data-calculado]');
   const anuncio = $<HTMLElement>('[data-anuncio]')!;
+  const lineaDonacion = $<HTMLElement>('[data-donacion-linea]');
+  const invitacion = $<HTMLElement>('[data-invitacion]');
   const estadoCompartir = $<HTMLElement>('[data-estado-compartir]')!;
   const botonRecalcular = $<HTMLButtonElement>('[data-accion="recalcular"]');
   const reloj = $<HTMLElement>('[data-reloj]');
@@ -299,6 +304,8 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     notaLatencia.textContent =
       estado.latencia === 1 ? t.notaLatenciaUno : rellenar(t.notaLatencia, { x: estado.latencia });
     despedida.textContent = t.despedidas[Math.floor(Math.random() * t.despedidas.length)];
+    if (invitacion) invitacion.hidden = true;
+    if (lineaDonacion) lineaDonacion.hidden = false;
     estadoCompartir.textContent = '';
 
     calculadoEn = usaHoraElegida ? null : inicio;
@@ -370,6 +377,28 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     if (usaHoraElegida) guardar(`hora-${pestana}`, escribirHora(estado.hora));
     navegar(urlDe(estado));
     mostrar(estado, { enfocar: true, desplazar: true });
+    revisarInvitacion();
+  });
+
+  // ── Invitación ocasional a donar ─────────────────────────────────────────
+  // Solo cuenta el botón "Calcular" (no los enlaces compartidos ni "atrás").
+  // El contador y la fecha se guardan solo en este dispositivo.
+  function revisarInvitacion() {
+    if (!invitacion || !lineaDonacion) return;
+    const calculos = (Number(leer('calculos')) || 0) + 1;
+    guardar('calculos', String(calculos));
+    const ultima = Number(leer('invitacion-vista')) || null;
+    const ahora = new Date();
+    if (!mostrarInvitacion(calculos, ahora, ultima, config.invitacion)) return;
+    guardar('invitacion-vista', String(ahora.getTime()));
+    const texto = invitacion.querySelector<HTMLElement>('[data-invitacion-texto]');
+    if (texto) texto.textContent = rellenar(t.invitacion, { x: calculos });
+    lineaDonacion.hidden = true;
+    invitacion.hidden = false;
+  }
+  $<HTMLButtonElement>('[data-invitacion-cerrar]')?.addEventListener('click', () => {
+    if (invitacion) invitacion.hidden = true;
+    titulo.focus();
   });
 
   raiz.addEventListener('click', (e) => {

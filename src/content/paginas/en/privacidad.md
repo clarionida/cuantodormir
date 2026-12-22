@@ -14,7 +14,7 @@ intro: "The short version: what you do here stays with you."
 
 ## What’s saved on your device
 
-So you don’t have to choose the same things every night, we save in your browser (with `localStorage`) how long it takes you to fall asleep, your cycle length if you adjusted it, the last times you chose and your preferred language. All of that stays on your device: it never reaches us or anyone else. You can delete it whenever you like from your browser settings, by clearing this site’s data.
+So you don’t have to choose the same things every night, we save in your browser (with `localStorage`) how long it takes you to fall asleep, your cycle length if you adjusted it, the last times you chose, your preferred language, how many times you’ve calculated and when we last showed you the invitation to support the site (so it never appears more than once every three months). All of that stays on your device: it never reaches us or anyone else. You can delete it whenever you like from your browser settings, by clearing this site’s data.
 
 When you calculate, your choices also appear in the page address (for example `/en/?despertar=08:00&latencia=15`). That way you can go back, reload or share the result. They’re only shared if you share the link.
 

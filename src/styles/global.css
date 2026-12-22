@@ -950,6 +950,35 @@ body:has(.avisos .aviso-barra:not([hidden])) {
   font-size: 0.875rem;
   color: var(--texto-suave);
 }
+/* Invitación ocasional (10.º cálculo, de día, una vez cada 90 días). */
+.invitacion {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid var(--linea);
+  border-radius: 1rem;
+  background: var(--superficie);
+}
+.invitacion-ante {
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--acento-2);
+}
+.invitacion-texto {
+  margin: 0;
+  color: var(--texto);
+}
+.invitacion-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.acerca-sostener .boton-te {
+  margin-top: 0.75rem;
+  font-weight: 650;
+}
 .boton-te {
   display: flex;
   width: fit-content;

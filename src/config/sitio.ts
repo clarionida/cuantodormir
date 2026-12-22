@@ -69,6 +69,19 @@ export const sitio = {
     minutosParaRecalcular: 5,
   },
 
+  // ── Invitación ocasional a donar ───────────────────────────────────────────
+  // Una tarjeta tranquila al final de los resultados (nunca una ventana
+  // emergente). El conteo se guarda solo en el dispositivo de cada persona.
+  donacion: {
+    // Se muestra a partir de este número de cálculos (botón "Calcular").
+    calculosAntesDeInvitar: 10,
+    // Solo de día, en la hora local del dispositivo: [desde, hasta).
+    horaDesde: 8,
+    horaHasta: 21,
+    // Días mínimos entre una invitación y la siguiente.
+    diasEntreInvitaciones: 90,
+  },
+
   // ── Verificación de buscadores ─────────────────────────────────────────────
   // Solo el valor del atributo content de cada meta etiqueta; vacío = sin etiqueta.
   verificacion: {

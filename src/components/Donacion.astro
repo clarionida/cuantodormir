@@ -1,20 +1,22 @@
 ---
-// Invitación a donar ("Invitar un té"). Solo se usa en el pie de página y al
-// final de los resultados. Nunca en ventanas emergentes ni antes de los
-// resultados.
+// Invitación a donar ("Invitar un té"). Se usa en el pie de página, al final
+// de los resultados y en "Acerca". Nunca en ventanas emergentes ni antes de
+// los resultados.
 import { sitio } from '../config/sitio';
 import { t } from '../i18n/rutas';
 import type { Idioma } from '../lib/hora';
 
 interface Props {
   idioma: Idioma;
+  /** Texto antes del botón; por defecto, el de la línea de donación. */
+  texto?: string;
 }
-const { idioma } = Astro.props;
+const { idioma, texto } = Astro.props;
 const tx = t(idioma);
 ---
 
 <p>
-  {tx.donacion.texto}
+  {texto ?? tx.donacion.texto}
   <a class="boton-te" href={sitio.enlaces.donacion} target="_blank" rel="noopener">
     <svg class="icono-taza" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
       <path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"></path>

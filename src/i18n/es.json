@@ -145,7 +145,14 @@
   },
   "donacion": {
     "texto": "¿Te ayudó a descansar? Este rincón es gratuito y sin anuncios. Si te nace, puedes invitarme un té.",
-    "boton": "Invitar un té"
+    "boton": "Invitar un té",
+    "tarjeta": {
+      "antetitulo": "Un rincón sin anuncios",
+      "texto": "Ya calculaste tus horas {x} veces con cuánto dormir. Es gratis y lo seguirá siendo: sin anuncios, sin cobros, sin registro y sin rastreo. Si te ha acompañado, puedes invitarme un té.",
+      "cerrar": "Ahora no"
+    },
+    "acercaTitulo": "Cómo se sostiene cuánto dormir",
+    "acercaTexto": "Usar cuánto dormir es gratis y lo seguirá siendo: sin anuncios, sin cobros, sin registro y sin rastreo. Lo hacemos con cariño desde Clariónida. Si te ha servido y quieres apoyarlo, puedes invitarnos un té."
   },
   "menu": {
     "guia": "Guía",
