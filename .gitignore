@@ -14,3 +14,6 @@ public/og-image.png
 # Sistema
 .DS_Store
 *.log
+
+# Capturas de pruebas locales
+capturas/
