@@ -98,6 +98,8 @@ const { analitica, verificacion } = sitio;
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Nombre que propone el iPhone al agregar el sitio a la pantalla de inicio. -->
+    <meta name="apple-mobile-web-app-title" content={sitio.marca} />
     <link rel="manifest" href={idioma === 'es' ? '/manifest.webmanifest' : `/${idioma}/manifest.webmanifest`} />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
