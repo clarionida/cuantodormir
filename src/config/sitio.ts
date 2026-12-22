@@ -83,7 +83,7 @@ export const sitio = {
   // Con activo: true, el flujo de despliegue envía las URL del sitemap a
   // IndexNow después de cada publicación (scripts/indexnow.mjs).
   indexNow: {
-    activo: false,
+    activo: true,
     clave: '6ce26cb303bfb8f7252c1bf1a2edab5f',
   },
 
