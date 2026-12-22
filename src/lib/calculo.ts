@@ -164,6 +164,24 @@ export function horasDeSiesta(
     }));
 }
 
+/**
+ * Lee un número entero de un texto (por ejemplo, un parámetro de la URL).
+ * Si falta, no es un número o queda fuera del rango, devuelve el valor por
+ * defecto: un enlace mal escrito nunca cambia el cálculo en silencio.
+ */
+export function numeroValido(
+  texto: string | null | undefined,
+  minimo: number,
+  maximo: number,
+  porDefecto: number,
+): number {
+  if (texto === null || texto === undefined || texto.trim() === '') return porDefecto;
+  const valor = Number(texto);
+  if (!Number.isFinite(valor)) return porDefecto;
+  const entero = Math.round(valor);
+  return entero >= minimo && entero <= maximo ? entero : porDefecto;
+}
+
 /** Limita un número a un rango y lo redondea. */
 export function acotar(valor: number, minimo: number, maximo: number): number {
   if (!Number.isFinite(valor)) return minimo;

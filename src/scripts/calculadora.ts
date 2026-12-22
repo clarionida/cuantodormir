@@ -4,6 +4,7 @@
 import {
   acotar,
   alMinuto,
+  numeroValido,
   escribirHora,
   horaDe,
   horasDeSiesta,
@@ -56,7 +57,9 @@ interface Datos {
     recomendado: string;
     yaPaso: string;
     notaLatencia: string;
+    notaLatenciaUno: string;
     valorLatencia: string;
+    valorLatenciaUno: string;
     siestas: Record<string, string>;
     despedidas: string[];
     copiado: string;
@@ -110,7 +113,7 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     ? new Rueda(nodoHora, (v) => formatearHora(desdeRueda(v), idioma))
     : null;
   const ruedaLatencia = new Rueda($<HTMLElement>('[data-rueda="latencia"]')!, (v) =>
-    rellenar(t.valorLatencia, { x: v.lat }),
+    rellenar(v.lat === 1 ? t.valorLatenciaUno : t.valorLatencia, { x: v.lat }),
   );
 
   function desdeRueda(v: Record<string, number>): HoraMinuto {
@@ -158,8 +161,8 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     if (!hora) return null;
     return {
       hora,
-      latencia: acotar(Number(p.get('latencia') ?? config.latencia), config.latenciaMin, config.latenciaMax),
-      ciclo: acotar(Number(p.get('ciclo') ?? config.ciclo), config.cicloMin, config.cicloMax),
+      latencia: numeroValido(p.get('latencia'), config.latenciaMin, config.latenciaMax, config.latencia),
+      ciclo: numeroValido(p.get('ciclo'), config.cicloMin, config.cicloMax, config.ciclo),
     };
   }
 
@@ -231,30 +234,46 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     return el;
   }
 
+  // Cada opción es una "entrada" numerada, como en un diccionario:
+  // número, hora grande, línea de ciclos y etiquetas con texto.
   function tarjeta(o: Opcion, indice: number): HTMLLIElement {
-    const li = crear('li', 'tarjeta');
-    if (o.recomendado) li.classList.add('tarjeta--recomendada');
-    if (o.pasada) li.classList.add('tarjeta--pasada');
+    const li = crear('li', 'entrada');
+    if (o.recomendado) li.classList.add('entrada--recomendada');
+    if (o.pasada) li.classList.add('entrada--pasada');
     li.style.animationDelay = reducido() ? '0ms' : `${indice * 40}ms`;
 
-    const hora = crear('p', 'tarjeta-hora');
-    const tiempo = crear('time', '', formatearHora(o.fecha, idioma));
+    const numero = crear('span', 'entrada-num', `${indice + 1}.`);
+    numero.setAttribute('aria-hidden', 'true');
+    li.append(numero);
+
+    const cuerpo = crear('div', 'entrada-cuerpo');
+    const hora = crear('p', 'entrada-hora');
+    const tiempo = crear('time', '');
     tiempo.setAttribute('datetime', fechaIso(o.fecha));
+    // "10:45 p. m." → la hora grande y el periodo más pequeño.
+    const texto = formatearHora(o.fecha, idioma);
+    const corte = texto.indexOf('\u00A0');
+    if (corte > 0) {
+      tiempo.append(texto.slice(0, corte), crear('span', 'entrada-periodo', texto.slice(corte)));
+    } else {
+      tiempo.textContent = texto;
+    }
     hora.append(tiempo);
-    li.append(hora);
+    cuerpo.append(hora);
 
     const duracion = formatearDuracion(o.minutosSueno, idioma);
     const linea =
       o.siestaMin !== undefined
         ? rellenar(t.siesta, { duracion })
         : rellenar(o.ciclos === 1 ? t.ciclo : t.ciclos, { n: o.ciclos ?? 0, duracion });
-    li.append(crear('p', 'tarjeta-linea', linea));
+    cuerpo.append(crear('p', 'entrada-linea', linea));
 
     if (o.siestaMin !== undefined) {
       const clave = String(config.siestas[indice] ?? o.siestaMin);
       const honesta = t.siestas[clave];
-      if (honesta) li.append(crear('p', 'tarjeta-siesta', honesta));
+      if (honesta) cuerpo.append(crear('p', 'entrada-siesta', honesta));
     }
+    li.append(cuerpo);
 
     if (o.recomendado || o.pasada) {
       const etiquetas = crear('p', 'etiquetas');
@@ -264,6 +283,7 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     }
     return li;
   }
+
 
   function frase(plural: string, singular: string, fecha: Date): string {
     return rellenar(horaEnSingular(fecha, idioma) ? singular : plural, {
@@ -275,9 +295,9 @@ function iniciar(raiz: HTMLElement, datos: Datos): void {
     const ahora = new Date();
     const { opciones: lista_, inicio } = calcular(estado, ahora);
     lista.replaceChildren(...lista_.map(tarjeta));
-    lista.classList.toggle('tarjetas--rejilla', pestana !== 'siesta');
 
-    notaLatencia.textContent = rellenar(t.notaLatencia, { x: estado.latencia });
+    notaLatencia.textContent =
+      estado.latencia === 1 ? t.notaLatenciaUno : rellenar(t.notaLatencia, { x: estado.latencia });
     despedida.textContent = t.despedidas[Math.floor(Math.random() * t.despedidas.length)];
     estadoCompartir.textContent = '';
 

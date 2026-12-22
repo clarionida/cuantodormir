@@ -54,7 +54,8 @@ const calculadora = d.calculadora;
 
 <Base
   idioma={idioma}
-  titulo={`${d.titulo} | ${sitio.marca}`.length <= 70 ? `${d.titulo} | ${sitio.marca}` : d.titulo}
+  seccion="guia"
+  titulo={d.tituloSeo ?? (`${d.titulo} | ${sitio.marca}`.length <= 60 ? `${d.titulo} | ${sitio.marca}` : d.titulo)}
   descripcion={d.descripcion}
   alternativas={alternativas}
   noindex={!d.revisado}

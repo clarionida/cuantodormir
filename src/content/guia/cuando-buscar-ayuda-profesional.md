@@ -72,7 +72,7 @@ No necesitas hacerlo perfecto. Con lo que recuerdes basta.
 
 ## Lo que la calculadora puede y no puede hacer
 
-La calculadora de cuánto dormir te ayuda a organizar tus horarios. En [Despertar a las…](/) escribes la hora a la que quieres despertar y te propone horas para acostarte, contando ciclos de 90 minutos y 15 minutos para dormirte. Recomendamos 5 o 6 ciclos, de 7 h 30 min a 9 h. Para las personas adultas, la recomendación es dormir 7 horas o más por noche de forma regular ([Watson y otros, 2015](https://pubmed.ncbi.nlm.nih.gov/25979105/)).
+La calculadora de cuánto dormir te ayuda a organizar tus horarios. En [Despertar a las…](/) eliges la hora a la que quieres despertar y te propone horas para acostarte, contando ciclos de 90 minutos y 15 minutos para dormirte. Recomendamos 5 o 6 ciclos, de 7 h 30 min a 9 h. Para las personas adultas, la recomendación es dormir 7 horas o más por noche de forma regular ([Watson y otros, 2015](https://pubmed.ncbi.nlm.nih.gov/25979105/)).
 
 Pero la calculadora no mide tu sueño, no detecta trastornos y no reemplaza a un profesional de la salud. Está pensada para personas adultas y hace cuentas sencillas a partir de promedios. Si tienes dudas sobre cómo funciona, lo explicamos en [preguntas frecuentes](/preguntas-frecuentes/).
 

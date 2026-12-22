@@ -20,8 +20,8 @@ const tx = t(idioma);
       class="video-boton"
       data-video={audio.youtubeId}
       data-titulo={audio.titulo}
-      aria-label={rellenar(tx.video.reproducir, { titulo: audio.titulo })}
     >
+      <span class="sr-only">{rellenar(tx.video.reproducir, { titulo: '' }).replace(/[«“”»]/g, '').trim()}:</span>
       <span class="video-play" aria-hidden="true">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M6 4.5v11l9-5.5-9-5.5Z"></path></svg>
       </span>

@@ -5,21 +5,18 @@
   "ogLocale": "en_US",
   "nombre": "English",
   "corto": "EN",
-
   "lema": "Find your best times to sleep, and wake up feeling lighter.",
   "saltar": "Skip to content",
   "inicio": "Home",
   "navCalculadoras": "Calculators",
   "navIdioma": "Language",
   "irAlInicio": "cuánto dormir, go to home page",
-
   "pestanas": {
     "despertar": "Wake up at…",
     "ahora": "Sleep now",
     "acostarse": "Sleep at…",
     "siesta": "Nap"
   },
-
   "calculadoras": {
     "despertar": {
       "metaTitulo": "cuánto dormir: sleep cycle calculator",
@@ -56,13 +53,11 @@
       "nombreApp": "Nap calculator"
     }
   },
-
   "rueda": {
     "hora": "Hour",
     "minutos": "Minutes",
     "periodo": "AM or PM"
   },
-
   "latencia": {
     "etiqueta": "How long does it take you to fall asleep?",
     "columna": "Minutes to fall asleep",
@@ -71,23 +66,21 @@
     "nota": "On average, about 15 minutes.",
     "info": "Most people take between 10 and 20 minutes to fall asleep. Less than 5 minutes may be a sign of being very tired, and regularly taking more than 30 minutes may point to trouble falling asleep.",
     "infoBoton": "More about how long it takes to fall asleep",
-    "cerrar": "Close"
+    "cerrar": "Close",
+    "valorTextoUno": "1 minute"
   },
-
   "ajuste": {
     "enlace": "Adjust my cycle",
     "explica": "If you often wake up groggy even when you time it well, try a slightly longer cycle.",
     "etiqueta": "Your cycle length",
     "restablecer": "Back to 90 min"
   },
-
   "calcular": "Calculate",
   "relojPlural": "It’s {hora} right now.",
   "relojSingular": "It’s {hora} right now.",
   "calculadoPlural": "Calculated at {hora}.",
   "calculadoSingular": "Calculated at {hora}.",
   "sinJs": "The calculator needs JavaScript to work. In the meantime, there’s a table with times already calculated below.",
-
   "resultados": {
     "ciclos": "{n} cycles · {duracion} of sleep",
     "ciclo": "1 cycle · {duracion} of sleep",
@@ -117,9 +110,9 @@
     "recalcular": "Recalculate with the current time",
     "acompanarte": "To keep you company",
     "acompanarteIntro": "If it helps you let go of the day, here’s a guided practice of the same length.",
-    "paraSiesta": "For the {x}-min nap"
+    "paraSiesta": "For the {x}-min nap",
+    "notaLatenciaUno": "We’ve already added the minute it takes you to fall asleep."
   },
-
   "ejemplos": {
     "titulo": "Example, already calculated",
     "notaLatencia": "With 15 minutes to fall asleep and 90-minute cycles.",
@@ -132,7 +125,6 @@
     "ciclosColumna": "{n} cycles ({duracion})",
     "siestaMinColumna": "{x} min"
   },
-
   "pie": {
     "aviso": "A gentle guide, not medical advice. If sleep is often hard for you, it’s worth talking it over with a health professional.",
     "credito": "Made with care by Clariónida",
@@ -145,58 +137,49 @@
     "instalarAndroid": "On Android: open the site in Chrome, tap the ⋮ menu, then “Add to Home screen” or “Install app”.",
     "instalarNota": "That way it’s one tap away, and it works even without internet."
   },
-
   "donacion": {
     "texto": "Did this help you rest? This little corner is free and ad-free. If you feel like it, you can buy me a tea.",
     "boton": "Buy me a tea"
   },
-
   "menu": {
     "guia": "Guide",
     "preguntas": "FAQ",
     "metodo": "How we calculate",
     "acerca": "About",
     "privacidad": "Privacy",
-    "paraDormir": "For sleep"
+    "paraDormir": "Meditations and sounds"
   },
-
   "video": {
     "aviso": "An ad may play before the video.",
     "reproducir": "Play “{titulo}”",
     "duracion": "{x} min",
     "canal": "Channel: {canal}"
   },
-
   "tipos": {
     "yoga-nidra": "Yoga nidra",
     "meditacion": "Meditations",
     "escaneo-corporal": "Body scans",
     "ambiente": "Ambient sounds"
   },
-
   "paraDormir": {
     "metaTitulo": "Meditations and sounds for sleep | cuánto dormir",
     "metaDescripcion": "Guided meditations, body scans and ambient sounds for sleep, chosen with care. They only load when you tap them.",
-    "titulo": "For sleep",
+    "titulo": "Meditations and sounds",
     "intro": "Meditations, body scans of about 15 minutes and ambient sounds we chose with care. Each video only loads when you tap it, from the version of YouTube that doesn’t use cookies.",
     "vacio": "We’re calmly choosing the first meditations and sounds. Come back soon."
   },
-
   "error404": {
     "metaTitulo": "Page not found | cuánto dormir",
     "titulo": "This page fell asleep.",
     "texto": "The link may have changed. Let us walk you back.",
     "volver": "Back to home"
   },
-
   "sinConexion": "You’re offline, but the calculator still works.",
-
   "sugerencia": {
     "texto": "This page is also in English",
     "cambiar": "Switch",
     "cerrar": "Close"
   },
-
   "guia": {
     "metaTitulo": "Sleep guide | cuánto dormir",
     "metaDescripcion": "Short, honest articles about sleep cycles, naps, caffeine and rest, with their scientific sources in plain view.",
@@ -217,7 +200,6 @@
     "migas": "Breadcrumb",
     "otros": "Keep reading"
   },
-
   "paginasMeta": {
     "preguntas": {
       "metaTitulo": "Sleep cycle FAQ | cuánto dormir",
@@ -225,8 +207,42 @@
       "titulo": "Frequently asked questions"
     }
   },
-
   "fechas": {
     "locale": "en-US"
+  },
+  "definicion": {
+    "silabas": "cuán·to dor·mir",
+    "categoria": "Sp. phr.",
+    "texto": "“How much to sleep.” The hours that let you wake up feeling lighter."
+  },
+  "navMenu": "Main menu",
+  "antetitulos": {
+    "despertar": "Sleep cycle calculator",
+    "ahora": "Calculator: if I fall asleep now",
+    "acostarse": "Calculator: when to wake up",
+    "siesta": "Nap calculator"
+  },
+  "menuCorto": {
+    "calculadora": "Calculator",
+    "meditaciones": "Meditations",
+    "guia": "Guide",
+    "preguntas": "FAQ"
+  },
+  "meditacion": {
+    "antetitulo": "To let go of the day",
+    "titulo": "Meditations and sounds for sleep",
+    "texto": "Yoga nidra, guided meditations, body scans and rain sounds to keep you company.",
+    "enlace": "Listen"
+  },
+  "relacionados": {
+    "guia": "From the guide",
+    "preguntas": "Frequently asked questions",
+    "todaGuia": "The whole guide",
+    "todasPreguntas": "All questions"
+  },
+  "columnas": {
+    "calculadoras": "Calculators",
+    "aprende": "Learn",
+    "clarionida": "Clariónida"
   }
 }

@@ -50,10 +50,11 @@ Además:
 ## Stack y principios
 
 - **[Astro](https://astro.build/) 7** con salida 100 % estática. Cada página es HTML real.
-- **TypeScript sin framework** en el navegador. Presupuesto: ≤ 30 KB de JS y ≤ 25 KB de CSS comprimidos (hoy ≈ 6 KB y ≈ 5 KB); se comprueba en cada compilación.
+- **TypeScript sin framework** en el navegador. Presupuesto: ≤ 30 KB de JS y ≤ 25 KB de CSS comprimidos (hoy ≈ 6 KB y ≈ 6 KB); se comprueba en cada compilación.
 - **CSS propio** con variables, en línea en cada página, sin destellos blancos al cargar (`color-scheme: dark`, fondo en el `<head>`). Transiciones entre páginas solo con CSS (`@view-transition`).
-- **Fuentes alojadas en el sitio** con [Fontsource](https://fontsource.org/): Newsreader (títulos) e Inter (interfaz), solo el subconjunto *latin*, con métricas de respaldo ajustadas para evitar saltos de diseño.
-- **Accesibilidad** WCAG 2.2 AA: foco visible, áreas táctiles de 44 px, contraste ≥ 6.4:1 en toda la paleta, `prefers-reduced-motion` respetado.
+- **Identidad propia:** paleta de bosque de noche con acento de luciérnaga (variables en `src/styles/global.css`) y lenguaje de diccionario (línea silábica, entradas numeradas, notas en cursiva).
+- **Fuentes alojadas en el sitio** con [Fontsource](https://fontsource.org/): Instrument Serif (títulos y horas) y Hanken Grotesk (interfaz, con cifras de ancho fijo para las ruedas), solo el subconjunto *latin*, con métricas de respaldo ajustadas para evitar saltos de diseño.
+- **Accesibilidad** WCAG 2.2 AA: foco visible, áreas táctiles de 44 px, contraste ≥ 7.6:1 en toda la paleta, texto ampliable al 200 % sin desplazamiento horizontal, `prefers-reduced-motion` respetado.
 - **Pruebas** con [Vitest](https://vitest.dev/).
 
 ## Empezar
@@ -178,7 +179,8 @@ traduccionDe: "slug-es"     # solo en traducciones
 - Título, descripción y un solo H1 por página; URL canónica; Open Graph y X/Twitter con `og-image.png`.
 - `sitemap.xml` propio con `hreflang` y sin borradores; `robots.txt` que permite todo y nombra de forma explícita a los rastreadores de búsqueda y de IA; `llms.txt` con un resumen del sitio.
 - JSON-LD: `Organization` y `WebSite` en todas las páginas, `WebApplication` en las calculadoras, `Article` y `BreadcrumbList` en los artículos y `FAQPage` en las preguntas frecuentes.
-- Bajo cada calculadora hay un texto explicativo y una tabla de ejemplo ya calculada en el HTML, legibles sin JavaScript.
+- Bajo cada calculadora hay un texto explicativo, una tabla de ejemplo ya calculada, tres artículos relacionados y tres preguntas frecuentes (campo `calculadoras` en `src/content/preguntas/*.yaml`), todo legible sin JavaScript.
+- Los artículos están en los tres idiomas, unidos por `traduccionDe` y con `hreflang` recíproco. `tituloSeo` (opcional) acorta el `<title>` sin cambiar el H1.
 
 ## Privacidad
 
@@ -231,4 +233,4 @@ Las sugerencias y los reportes de errores son bienvenidos en los *issues* del re
   - el nombre "cuánto dormir", el logo y el símbolo (`src/marca/`, `public/favicon.svg`, `public/logo.svg`) y las imágenes que se generan a partir de ellos.
 
   Si haces tu propia versión, usa otro nombre, otro logo y tus propios textos.
-- Las fuentes Newsreader e Inter se distribuyen bajo la SIL Open Font License; los íconos de redes vienen de [simple-icons](https://simpleicons.org/) (CC0) y cada marca pertenece a su dueño.
+- Las fuentes Instrument Serif y Hanken Grotesk se distribuyen bajo la SIL Open Font License; los íconos de redes vienen de [simple-icons](https://simpleicons.org/) (CC0) y cada marca pertenece a su dueño.

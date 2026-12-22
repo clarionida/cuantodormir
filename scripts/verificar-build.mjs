@@ -134,7 +134,9 @@ for (const url of calculadoras) {
   if (!p.html.includes('<table')) error(`${url}: falta la tabla de ejemplo`);
 }
 for (const [url, p] of paginas) {
-  if (!p.noindex && decodificar(p.descripcion).length > 160) avisos.push(`${url}: descripción larga (${p.descripcion.length})`);
+  if (p.noindex) continue;
+  if (decodificar(p.descripcion).length > 160) avisos.push(`${url}: descripción larga (${p.descripcion.length})`);
+  if (decodificar(p.titulo).length > 60) avisos.push(`${url}: título de ${decodificar(p.titulo).length} caracteres (Google suele cortar a partir de 60)`);
 }
 
 // ── Resultado ──────────────────────────────────────────────────────────────

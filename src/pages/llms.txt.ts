@@ -3,7 +3,7 @@
 import type { APIRoute } from 'astro';
 import { sitio } from '../config/sitio';
 import { RUTAS, t } from '../i18n/rutas';
-import { articulosRevisadosEnEspanol, urlDe } from '../lib/guia';
+import { articulosPublicados, articulosRevisadosEnEspanol, urlDe } from '../lib/guia';
 
 export const GET: APIRoute = async () => {
   const u = (ruta: string) => new URL(ruta, sitio.dominio).href;
@@ -11,8 +11,13 @@ export const GET: APIRoute = async () => {
   const en = t('en');
   const pt = t('pt');
   const articulos = await articulosRevisadosEnEspanol();
+  const articulosEn = await articulosPublicados('en');
+  const articulosPt = await articulosPublicados('pt');
+  const lista = (as: typeof articulos) => as.map((a) => `- [${a.data.titulo}](${u(urlDe(a))})`).join('\n');
 
   const texto = `# ${sitio.marca}
+
+*cuán·to dor·mir* · loc. Las horas que te dejan despertar con ligereza.
 
 > Calculadora gratuita de ciclos de sueño en español, inglés y portugués: dice a qué hora acostarte o despertar sumando ciclos de unos 90 minutos más el tiempo que tardas en dormirte, e incluye una calculadora de siesta. La hace Clariónida, cita sus fuentes científicas y es honesta sobre lo aproximado.
 
@@ -34,18 +39,21 @@ Lo hace Clariónida con fuentes científicas citadas en cada página; es honesto
 - [${es.menu.metodo}](${u(RUTAS.metodo.es)}): fórmula, límites y fuentes.
 - [${es.menu.preguntas}](${u(RUTAS.preguntas.es)})
 - [${es.menu.guia}](${u(RUTAS.guia.es)})
-${articulos.map((a) => `- [${a.data.titulo}](${u(urlDe(a))})`).join('\n')}
+${lista(articulos)}
+- [${es.menu.paraDormir}](${u(RUTAS.paraDormir.es)}): yoga nidra, meditaciones guiadas, escaneos corporales y sonidos de ambiente para dormir (videos de YouTube sin cookies).
 - [${es.menu.acerca}](${u(RUTAS.acerca.es)})
 
 ## English
 
 - [${en.pestanas.despertar}](${u(RUTAS.despertar.en)}) · [${en.pestanas.ahora}](${u(RUTAS.ahora.en)}) · [${en.pestanas.acostarse}](${u(RUTAS.acostarse.en)}) · [${en.pestanas.siesta}](${u(RUTAS.siesta.en)})
-- [${en.menu.metodo}](${u(RUTAS.metodo.en)}) · [${en.menu.preguntas}](${u(RUTAS.preguntas.en)}) · [${en.menu.acerca}](${u(RUTAS.acerca.en)})
+- [${en.menu.metodo}](${u(RUTAS.metodo.en)}) · [${en.menu.preguntas}](${u(RUTAS.preguntas.en)}) · [${en.menu.paraDormir}](${u(RUTAS.paraDormir.en)}) · [${en.menu.acerca}](${u(RUTAS.acerca.en)})
+${lista(articulosEn)}
 
 ## Português (Brasil)
 
 - [${pt.pestanas.despertar}](${u(RUTAS.despertar.pt)}) · [${pt.pestanas.ahora}](${u(RUTAS.ahora.pt)}) · [${pt.pestanas.acostarse}](${u(RUTAS.acostarse.pt)}) · [${pt.pestanas.siesta}](${u(RUTAS.siesta.pt)})
-- [${pt.menu.metodo}](${u(RUTAS.metodo.pt)}) · [${pt.menu.preguntas}](${u(RUTAS.preguntas.pt)}) · [${pt.menu.acerca}](${u(RUTAS.acerca.pt)})
+- [${pt.menu.metodo}](${u(RUTAS.metodo.pt)}) · [${pt.menu.preguntas}](${u(RUTAS.preguntas.pt)}) · [${pt.menu.paraDormir}](${u(RUTAS.paraDormir.pt)}) · [${pt.menu.acerca}](${u(RUTAS.acerca.pt)})
+${lista(articulosPt)}
 `;
   return new Response(texto, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

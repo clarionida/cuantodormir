@@ -101,8 +101,8 @@ export const sitio = {
 
   // Colores de la marca (iguales a las variables CSS).
   colores: {
-    fondo: '#0E1530',
-    acento: '#E2C27D',
+    fondo: '#0F1915',
+    acento: '#E2D86C',
   },
 } as const;
 

@@ -13,7 +13,9 @@ import { alternativasDe, ruta, t, type Calculadora } from '../i18n/rutas';
 import { leerHora } from '../lib/calculo';
 import { formatearHora, periodo, rellenar, type Idioma } from '../lib/hora';
 import { esquemaAplicacion } from '../lib/esquemas';
-import { yogaNidraPara } from '../lib/audios';
+import { hayAudios, yogaNidraPara } from '../lib/audios';
+import { articulosPublicados, urlDe } from '../lib/guia';
+import { markdownMinimo } from '../lib/texto';
 
 interface Props {
   idioma: Idioma;
@@ -75,6 +77,19 @@ const acompanar =
         .filter((g) => g.audios.length > 0)
     : [];
 
+// Enlaces internos bajo la herramienta: 3 artículos de la guía (primero los
+// de esta calculadora) y hasta 3 preguntas frecuentes marcadas para ella.
+const articulos = await articulosPublicados(idioma);
+const relacionados = [
+  ...articulos.filter((a) => a.data.calculadora === pestana),
+  ...articulos.filter((a) => a.data.calculadora !== pestana),
+].slice(0, 3);
+const faq = await getEntry('preguntas', idioma);
+const preguntas = (faq?.data.preguntas ?? [])
+  .filter((p) => p.calculadoras?.includes(pestana))
+  .slice(0, 3)
+  .map((p) => ({ pregunta: p.pregunta, html: markdownMinimo(p.respuesta) }));
+
 const datos = {
   idioma,
   pestana,
@@ -102,7 +117,9 @@ const datos = {
     recomendado: tx.resultados.recomendado,
     yaPaso: tx.resultados.yaPaso,
     notaLatencia: tx.resultados.notaLatencia,
+    notaLatenciaUno: tx.resultados.notaLatenciaUno,
     valorLatencia: tx.latencia.valorTexto,
+    valorLatenciaUno: tx.latencia.valorTextoUno,
     siestas: tx.resultados.siestas,
     despedidas: tx.resultados.despedidas,
     copiado: tx.resultados.copiado,
@@ -128,11 +145,13 @@ const esquemas = [
   descripcion={c.metaDescripcion}
   alternativas={alternativasDe(pestana)}
   esquemas={esquemas}
+  seccion="calculadora"
 >
   <Pestanas idioma={idioma} activa={pestana} />
 
   <div class="contenedor" data-calculadora>
     <div class="calc-cabecera">
+      <p class="antetitulo">{tx.antetitulos[pestana]}</p>
       <h1>{c.titulo}</h1>
       {
         pestana === 'ahora' ? (
@@ -159,6 +178,8 @@ const esquemas = [
     <form data-formulario novalidate>
       {
         usaHora && (
+          <div class="paso">
+          <span class="paso-num" aria-hidden="true">1.</span>
           <div class="campo">
             <span class="campo-etiqueta" id={`etiqueta-hora-${pestana}`}>
               {'etiquetaHora' in c ? c.etiquetaHora : ''}
@@ -171,9 +192,12 @@ const esquemas = [
               separadores={[':', null]}
             />
           </div>
+          </div>
         )
       }
 
+      <div class="paso">
+      <span class="paso-num" aria-hidden="true">{usaHora ? '2.' : '1.'}</span>
       <div class="campo">
         <span class="campo-etiqueta" id={`etiqueta-latencia-${pestana}`}>{tx.latencia.etiqueta}</span>
         <Rueda
@@ -204,6 +228,7 @@ const esquemas = [
             </span>
           </span>
         </p>
+      </div>
       </div>
 
       <details class="ajuste">
@@ -237,7 +262,7 @@ const esquemas = [
     <section class="resultados" data-resultados hidden aria-labelledby={`titulo-resultados-${pestana}`}>
       <h2 id={`titulo-resultados-${pestana}`} tabindex="-1" data-titulo-resultados>{c.resultados}</h2>
       {!usaHora && <p class="calculado" data-calculado hidden />}
-      <ol class="tarjetas" data-tarjetas></ol>
+      <ol class="entradas" data-tarjetas></ol>
       <div class="resultados-notas">
         <p data-nota-latencia></p>
         {
@@ -285,6 +310,17 @@ const esquemas = [
         )
       }
 
+      {
+        hayAudios && (
+          <a class="meditacion" href={ruta('paraDormir', idioma)}>
+            <span class="meditacion-ante">{tx.meditacion.antetitulo}</span>
+            <span class="meditacion-titulo">{tx.meditacion.titulo}</span>
+            <span class="meditacion-texto">{tx.meditacion.texto}</span>
+            <span class="meditacion-enlace">{tx.meditacion.enlace} →</span>
+          </a>
+        )
+      }
+
       <div class="donacion-linea">
         <Donacion idioma={idioma} />
       </div>
@@ -296,6 +332,45 @@ const esquemas = [
   <section class="contenedor texto-largo">
     {Content && <Content />}
     <TablaEjemplo idioma={idioma} pestana={pestana} />
+
+    {
+      relacionados.length > 0 && (
+        <section class="relacionados" aria-labelledby={`rel-guia-${pestana}`}>
+          <h2 id={`rel-guia-${pestana}`}>{tx.relacionados.guia}</h2>
+          <ol class="lista-entradas">
+            {relacionados.map((a, i) => (
+              <li>
+                <span class="lista-num" aria-hidden="true">{i + 1}.</span>
+                <a href={urlDe(a)}>
+                  <span class="titulo-articulo">{a.data.titulo}</span>
+                  <span class="resumen">{a.data.descripcion}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p class="enlace-flecha">
+            <a href={ruta('guia', idioma)}>{tx.relacionados.todaGuia} →</a>
+          </p>
+        </section>
+      )
+    }
+
+    {
+      preguntas.length > 0 && (
+        <section class="relacionados" aria-labelledby={`rel-faq-${pestana}`}>
+          <h2 id={`rel-faq-${pestana}`}>{tx.relacionados.preguntas}</h2>
+          {preguntas.map((p) => (
+            <div class="pregunta">
+              <h3>{p.pregunta}</h3>
+              <div set:html={p.html} />
+            </div>
+          ))}
+          <p class="enlace-flecha">
+            <a href={ruta('preguntas', idioma)}>{tx.relacionados.todasPreguntas} →</a>
+          </p>
+        </section>
+      )
+    }
   </section>
 
   <script type="application/json" id="cd-datos" set:html={JSON.stringify(datos)} />

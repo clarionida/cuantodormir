@@ -5,21 +5,18 @@
   "ogLocale": "pt_BR",
   "nombre": "Português",
   "corto": "PT",
-
   "lema": "Calcule seus horários para dormir e acordar com mais leveza.",
   "saltar": "Pular para o conteúdo",
   "inicio": "Início",
   "navCalculadoras": "Calculadoras",
   "navIdioma": "Idioma",
   "irAlInicio": "cuánto dormir, ir para o início",
-
   "pestanas": {
     "despertar": "Acordar às…",
     "ahora": "Dormir agora",
     "acostarse": "Dormir às…",
     "siesta": "Soneca"
   },
-
   "calculadoras": {
     "despertar": {
       "metaTitulo": "cuánto dormir: calculadora de ciclos de sono",
@@ -56,13 +53,11 @@
       "nombreApp": "Calculadora de soneca"
     }
   },
-
   "rueda": {
     "hora": "Hora",
     "minutos": "Minutos",
     "periodo": ""
   },
-
   "latencia": {
     "etiqueta": "Quanto tempo você leva para pegar no sono?",
     "columna": "Minutos para pegar no sono",
@@ -71,23 +66,21 @@
     "nota": "Em média, uns 15 minutos.",
     "info": "A maioria das pessoas leva entre 10 e 20 minutos para pegar no sono. Menos de 5 minutos pode ser sinal de muito cansaço, e levar mais de 30 minutos com frequência pode indicar dificuldade para adormecer.",
     "infoBoton": "Mais informações sobre o tempo para pegar no sono",
-    "cerrar": "Fechar"
+    "cerrar": "Fechar",
+    "valorTextoUno": "1 minuto"
   },
-
   "ajuste": {
     "enlace": "Ajustar meu ciclo",
     "explica": "Se você costuma acordar com a cabeça pesada mesmo calculando bem, experimente um ciclo um pouco mais longo.",
     "etiqueta": "Duração do seu ciclo",
     "restablecer": "Voltar para 90 min"
   },
-
   "calcular": "Calcular",
   "relojPlural": "Agora são {hora}.",
   "relojSingular": "Agora é {hora}.",
   "calculadoPlural": "Calculado às {hora}.",
   "calculadoSingular": "Calculado à {hora}.",
   "sinJs": "A calculadora precisa de JavaScript para funcionar. Enquanto isso, mais abaixo há uma tabela com horários já calculados.",
-
   "resultados": {
     "ciclos": "{n} ciclos · {duracion} de sono",
     "ciclo": "1 ciclo · {duracion} de sono",
@@ -117,9 +110,9 @@
     "recalcular": "Recalcular com o horário de agora",
     "acompanarte": "Para te acompanhar",
     "acompanarteIntro": "Se ajudar você a desacelerar, aqui está uma prática guiada com a mesma duração.",
-    "paraSiesta": "Para a soneca de {x} min"
+    "paraSiesta": "Para a soneca de {x} min",
+    "notaLatenciaUno": "Já somamos o minuto que você leva para pegar no sono."
   },
-
   "ejemplos": {
     "titulo": "Exemplo já calculado",
     "notaLatencia": "Com 15 minutos para pegar no sono e ciclos de 90 minutos.",
@@ -132,7 +125,6 @@
     "ciclosColumna": "{n} ciclos ({duracion})",
     "siestaMinColumna": "{x} min"
   },
-
   "pie": {
     "aviso": "Um guia gentil, não um conselho médico. Se dormir costuma ser difícil para você, vale a pena conversar com um profissional de saúde.",
     "credito": "Feito com carinho por Clariónida",
@@ -145,58 +137,49 @@
     "instalarAndroid": "No Android: abra o site no Chrome, toque no menu ⋮ e depois em “Adicionar à tela inicial” ou “Instalar app”.",
     "instalarNota": "Assim ela fica a um toque, e funciona mesmo sem internet."
   },
-
   "donacion": {
     "texto": "Isso te ajudou a descansar? Este cantinho é gratuito e sem anúncios. Se tiver vontade, você pode me pagar um chá.",
     "boton": "Me paga um chá"
   },
-
   "menu": {
     "guia": "Guia",
     "preguntas": "Perguntas frequentes",
     "metodo": "Como calculamos",
     "acerca": "Sobre",
     "privacidad": "Privacidade",
-    "paraDormir": "Para dormir"
+    "paraDormir": "Meditações e sons"
   },
-
   "video": {
     "aviso": "Pode aparecer um anúncio antes do vídeo.",
     "reproducir": "Reproduzir “{titulo}”",
     "duracion": "{x} min",
     "canal": "Canal: {canal}"
   },
-
   "tipos": {
     "yoga-nidra": "Yoga nidra",
     "meditacion": "Meditações",
     "escaneo-corporal": "Escaneamentos corporais",
     "ambiente": "Sons de ambiente"
   },
-
   "paraDormir": {
     "metaTitulo": "Meditações e sons para dormir | cuánto dormir",
     "metaDescripcion": "Meditações guiadas, escaneamentos corporais e sons de ambiente para dormir, escolhidos com carinho. Só carregam quando você toca neles.",
-    "titulo": "Para dormir",
+    "titulo": "Meditações e sons",
     "intro": "Meditações, escaneamentos corporais de cerca de 15 minutos e sons de ambiente que escolhemos com carinho. Cada vídeo só carrega quando você toca nele, pela versão do YouTube que não usa cookies.",
     "vacio": "Estamos escolhendo com calma as primeiras meditações e sons. Volte em breve."
   },
-
   "error404": {
     "metaTitulo": "Página não encontrada | cuánto dormir",
     "titulo": "Esta página pegou no sono.",
     "texto": "Talvez o link tenha mudado. A gente te acompanha de volta.",
     "volver": "Voltar ao início"
   },
-
   "sinConexion": "Você está sem internet, mas a calculadora continua funcionando.",
-
   "sugerencia": {
     "texto": "Esta página também está em português",
     "cambiar": "Mudar",
     "cerrar": "Fechar"
   },
-
   "guia": {
     "metaTitulo": "Guia do bom sono | cuánto dormir",
     "metaDescripcion": "Artigos curtos e honestos sobre ciclos de sono, sonecas, cafeína e descanso, com as fontes científicas à vista.",
@@ -217,7 +200,6 @@
     "migas": "Trilha de navegação",
     "otros": "Continue lendo"
   },
-
   "paginasMeta": {
     "preguntas": {
       "metaTitulo": "Perguntas frequentes sobre ciclos de sono | cuánto dormir",
@@ -225,8 +207,42 @@
       "titulo": "Perguntas frequentes"
     }
   },
-
   "fechas": {
     "locale": "pt-BR"
+  },
+  "definicion": {
+    "silabas": "cuán·to dor·mir",
+    "categoria": "loc. esp.",
+    "texto": "“Quanto dormir.” As horas que deixam você acordar com mais leveza."
+  },
+  "navMenu": "Menu principal",
+  "antetitulos": {
+    "despertar": "Calculadora de ciclos de sono",
+    "ahora": "Calculadora: se eu dormir agora",
+    "acostarse": "Calculadora: hora de acordar",
+    "siesta": "Calculadora de soneca"
+  },
+  "menuCorto": {
+    "calculadora": "Calculadora",
+    "meditaciones": "Meditações",
+    "guia": "Guia",
+    "preguntas": "Perguntas"
+  },
+  "meditacion": {
+    "antetitulo": "Para desacelerar",
+    "titulo": "Meditações e sons para dormir",
+    "texto": "Yoga nidra, meditações guiadas, escaneamentos corporais e sons de chuva para te acompanhar.",
+    "enlace": "Ouvir"
+  },
+  "relacionados": {
+    "guia": "Do guia",
+    "preguntas": "Perguntas frequentes",
+    "todaGuia": "Todo o guia",
+    "todasPreguntas": "Todas as perguntas"
+  },
+  "columnas": {
+    "calculadoras": "Calculadoras",
+    "aprende": "Aprenda",
+    "clarionida": "Clariónida"
   }
 }

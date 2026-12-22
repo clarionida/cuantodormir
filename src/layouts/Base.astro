@@ -2,9 +2,10 @@
 // Plantilla común de todas las páginas: <head> (SEO, idiomas, íconos,
 // fuentes), encabezado, contenido y pie de página.
 import '../styles/global.css';
-import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
-import newsreaderUrl from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
-import Encabezado from '../components/Encabezado.astro';
+import hankenUrl from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
+import serifUrl from '@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url';
+import serifItalicaUrl from '@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2?url';
+import Encabezado, { type Seccion } from '../components/Encabezado.astro';
 import Pie from '../components/Pie.astro';
 import { sitio } from '../config/sitio';
 import { IDIOMAS, t, type Alternativas } from '../i18n/rutas';
@@ -24,6 +25,8 @@ interface Props {
   ogTipo?: 'website' | 'article';
   /** Muestra el lema bajo el logo. */
   conLema?: boolean;
+  /** Sección del menú principal que se marca como actual. */
+  seccion?: Seccion;
   /** false en la página 404 (no tiene URL canónica propia). */
   conCanonica?: boolean;
   /** Fechas para artículos (Open Graph). */
@@ -41,6 +44,7 @@ const {
   ogTipo = 'website',
   conLema = true,
   conCanonica = true,
+  seccion,
   publicado,
   actualizado,
 } = Astro.props;
@@ -62,10 +66,11 @@ const jsonLd = [esquemaOrganizacion(), esquemaSitioWeb(), ...esquemas];
 // Fuentes alojadas en el propio sitio. "Fallback" ajusta las métricas de la
 // fuente del sistema para que el texto no salte cuando llega la fuente real.
 const cssFuentes = `
-@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(${interUrl}) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Newsreader';font-style:normal;font-display:swap;font-weight:200 800;src:url(${newsreaderUrl}) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Inter Fallback';src:local('Arial'),local('Helvetica'),local('Roboto');size-adjust:107.1%;ascent-override:90.4%;descent-override:22.5%;line-gap-override:0%}
-@font-face{font-family:'Newsreader Fallback';src:local('Times New Roman'),local('Times'),local('Noto Serif');size-adjust:101%;ascent-override:72.8%;descent-override:26.2%;line-gap-override:0%}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-display:swap;font-weight:100 900;src:url(${hankenUrl}) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-display:swap;font-weight:400;src:url(${serifUrl}) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;font-weight:400;src:url(${serifItalicaUrl}) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Hanken Fallback';src:local('Arial'),local('Helvetica'),local('Roboto');size-adjust:102%;ascent-override:98%;descent-override:29.7%;line-gap-override:0%}
+@font-face{font-family:'Instrument Fallback';src:local('Times New Roman'),local('Times'),local('Noto Serif');size-adjust:82%;ascent-override:120.7%;descent-override:37.8%;line-gap-override:0%}
 `;
 
 const { analitica, verificacion } = sitio;
@@ -78,7 +83,7 @@ const { analitica, verificacion } = sitio;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content={sitio.colores.fondo} />
-    <style is:inline>html,body{background:#0E1530;color:#E7E2D6}</style>
+    <style is:inline>html,body{background:#0F1915;color:#ECEADF}</style>
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
     {conCanonica && <link rel="canonical" href={canonica} />}
@@ -86,8 +91,8 @@ const { analitica, verificacion } = sitio;
     {hreflangs.map((h) => <link rel="alternate" hreflang={h.hreflang} href={h.href} />)}
     {hreflangs.length > 0 && xDefault && <link rel="alternate" hreflang="x-default" href={xDefault} />}
 
-    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={newsreaderUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={hankenUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={serifUrl} as="font" type="font/woff2" crossorigin />
     <style is:inline set:html={cssFuentes} />
 
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -143,7 +148,7 @@ const { analitica, verificacion } = sitio;
   <body data-idioma={idioma}>
     <a class="saltar" href="#contenido">{tx.saltar}</a>
 
-    <Encabezado idioma={idioma} alternativas={alternativas} conLema={conLema} />
+    <Encabezado idioma={idioma} alternativas={alternativas} conLema={conLema} seccion={seccion} />
 
     <main id="contenido" tabindex="-1">
       <slot />
