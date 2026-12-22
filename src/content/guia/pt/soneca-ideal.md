@@ -47,7 +47,7 @@ Por isso, uma soneca mais longa nem sempre parece melhor ao abrir os olhos. Se q
 
 ## As quatro sonecas da calculadora
 
-A aba [Soneca](/pt/soneca/) oferece quatro durações. É assim que pensamos cada uma, com honestidade sobre o que o estudo respalda e o que não respalda.
+A aba [Tirar uma soneca](/pt/soneca/) oferece quatro durações. É assim que pensamos cada uma, com honestidade sobre o que o estudo respalda e o que não respalda.
 
 ### 10 minutos
 

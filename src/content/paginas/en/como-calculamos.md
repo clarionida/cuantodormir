@@ -16,7 +16,7 @@ All four tabs use the same formula, read in different directions:
 - **Wake up at…** counts backward: bedtime = wake-up time − n × 90 min − latency, with n from 6 to 1. If an option has already passed, you’ll see it dimmed with the label “Already passed.”
 - **Sleep now** starts from your device’s current time: now + latency + n × 90 min, with n from 1 to 6.
 - **Sleep at…** starts from the time you plan to go to bed: chosen time + latency + n × 90 min.
-- **Nap** adds a short length: now + latency + 10, 18 or 25 minutes, or a full 90-minute cycle.
+- **Take a nap** adds a short length: now + latency + 10, 18 or 25 minutes, or a full 90-minute cycle.
 
 With 15 minutes of latency, if you want to wake up at 8:00 AM, your options are 10:45 PM (6 cycles), 12:15 AM (5 cycles), 1:45 AM, 3:15 AM, 4:45 AM and 6:15 AM.
 

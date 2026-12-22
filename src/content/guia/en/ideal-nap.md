@@ -47,7 +47,7 @@ That’s why a longer nap doesn’t always feel better when you open your eyes. 
 
 ## The calculator’s four naps
 
-The [Nap](/en/nap/) tab offers you four lengths. Here’s how we think about each one, being honest about what the study supports and what it doesn’t.
+The [Take a nap](/en/nap/) tab offers you four lengths. Here’s how we think about each one, being honest about what the study supports and what it doesn’t.
 
 ### 10 minutes
 

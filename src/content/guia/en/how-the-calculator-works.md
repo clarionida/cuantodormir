@@ -49,7 +49,7 @@ It takes the current time on your device, adds the time to fall asleep and then 
 
 It works just like “Sleep now,” but you choose the time you go to bed. It’s useful for planning a night calmly, before it arrives.
 
-### Nap
+### Take a nap
 
 It offers you four lengths: 10, 18, 25 and 90 minutes, and shows you what time the alarm would go off with each one. It adds the time it takes you to fall asleep and the length of the nap to the current time. For example, if it’s 3:00 PM and you take about 15 minutes to fall asleep, the alarm for the 10-minute nap would go off at 3:25 PM. The first three are short naps. The 90-minute one equals a full cycle, based on the average the calculator uses.
 
