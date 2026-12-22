@@ -1,6 +1,6 @@
 ---
-// Encabezado: marca, selector de idioma (ES · EN · PT), la línea de
-// diccionario (en las calculadoras) y el menú principal.
+// Encabezado: marca, selector de idioma (ES · EN · PT), la frase corta
+// (en las calculadoras) y el menú principal.
 import Simbolo from './Simbolo.astro';
 import { IDIOMAS, ruta, t, type Alternativas } from '../i18n/rutas';
 import type { Idioma } from '../lib/hora';
@@ -17,7 +17,6 @@ interface Props {
 const { idioma, alternativas, conLema = true, seccion } = Astro.props;
 const tx = t(idioma);
 const inicio = ruta('despertar', idioma);
-const d = tx.definicion;
 
 // Si una página no existe en otro idioma (por ejemplo, un artículo que aún
 // no se traduce), el selector lleva al índice de la guía de ese idioma.
@@ -65,13 +64,7 @@ const menu = [
     </nav>
   </div>
   {
-    conLema && (
-      <p class="definicion">
-        <span class="definicion-silabas" lang="es">{d.silabas}</span>
-        <span aria-hidden="true"> · </span>
-        <span class="definicion-cat">{d.categoria}</span> {d.texto}
-      </p>
-    )
+    conLema && <p class="lema">{tx.lema}</p>
   }
   <nav class="menu-principal" aria-label={tx.navMenu}>
     <ul>

@@ -33,9 +33,25 @@ const vacio = grupos.length === 0;
     </header>
     {vacio && <p class="suave">{p.vacio}</p>}
     {
+      grupos.length > 1 && (
+        <nav class="indice" aria-labelledby="indice-titulo">
+          <p class="indice-titulo" id="indice-titulo">{p.indice}</p>
+          <ul>
+            {grupos.map((g) => (
+              <li>
+                <a href={`#${g.tipo}`}>
+                  {tx.tipos[g.tipo]} <span class="indice-cantidad">· {g.elementos.length}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    {
       grupos.map((g) => (
-        <section>
-          <h2>{tx.tipos[g.tipo]}</h2>
+        <section id={g.tipo} class="grupo-videos" aria-labelledby={`titulo-${g.tipo}`}>
+          <h2 id={`titulo-${g.tipo}`}>{tx.tipos[g.tipo]}</h2>
           <ul class="videos">
             {g.elementos.map((a) => (
               <li>

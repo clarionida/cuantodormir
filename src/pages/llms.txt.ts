@@ -17,8 +17,6 @@ export const GET: APIRoute = async () => {
 
   const texto = `# ${sitio.marca}
 
-*cuán·to dor·mir* · loc. Las horas que te dejan despertar con ligereza.
-
 > Calculadora gratuita de ciclos de sueño en español, inglés y portugués: dice a qué hora acostarte o despertar sumando ciclos de unos 90 minutos más el tiempo que tardas en dormirte, e incluye una calculadora de siesta. La hace Clariónida, cita sus fuentes científicas y es honesta sobre lo aproximado.
 
 Fórmula: hora de despertar = hora de acostarte + tiempo para dormirte + n × 90 min. Se sugieren 5 o 6 ciclos (de 7 h 30 min a 9 h), en línea con las 7 horas o más que recomiendan las guías para personas adultas (Watson y otros, 2015, https://pubmed.ncbi.nlm.nih.gov/25979105/). Los 90 minutos son un promedio: en 6064 ciclos registrados en laboratorio la mediana fue de 96 minutos, con mucha variación entre personas (Sleep Health, 2024, https://pubmed.ncbi.nlm.nih.gov/37914631/). Está pensada para personas adultas y no reemplaza a un profesional de la salud.

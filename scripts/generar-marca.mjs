@@ -107,9 +107,7 @@ function luciernagas(ancho, alto, cantidad, semilla = 11) {
 
 function ogSvg() {
   const nombre = textoEnTrazo('cuánto dormir', 0, 0, 132);
-  const silabas = textoEnTrazo('cuán·to dor·mir', 0, 0, 34);
-  const lema1 = textoEnTrazo('Las horas que te dejan', 0, 0, 50);
-  const lema2 = textoEnTrazo('despertar con ligereza.', 0, 0, 50);
+  const lema = textoEnTrazo('Calcula tus ciclos de sueño en segundos.', 0, 0, 54);
   const x = 110;
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">` +
@@ -121,10 +119,8 @@ function ogSvg() {
       luciernagas(1200, 630, 26) +
       `<g transform="translate(${x} 92) scale(2.6)">${simboloSvg(ACENTO)}</g>` +
       `<g transform="translate(${x} 318)"><path d="${nombre.d}" fill="${TEXTO}"/></g>` +
-      `<g transform="translate(${x + 4} 372)"><path d="${silabas.d}" fill="${NIEBLA}"/></g>` +
-      `<line x1="${x}" y1="410" x2="${x + 560}" y2="410" stroke="${LINEA}" stroke-width="2"/>` +
-      `<g transform="translate(${x} 475)"><path d="${lema1.d}" fill="${TEXTO}"/></g>` +
-      `<g transform="translate(${x} 535)"><path d="${lema2.d}" fill="${TEXTO_SUAVE}"/></g>` +
+      `<line x1="${x}" y1="380" x2="${x + 560}" y2="380" stroke="${LINEA}" stroke-width="2"/>` +
+      `<g transform="translate(${x} 460)"><path d="${lema.d}" fill="${NIEBLA}"/></g>` +
       `</svg>`,
   );
 }

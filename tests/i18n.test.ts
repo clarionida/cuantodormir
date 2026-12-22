@@ -19,8 +19,19 @@ describe('Textos de la interfaz', () => {
     });
   }
 
-  it('Las despedidas son cuatro en cada idioma', () => {
-    for (const textos of [es, en, pt]) expect(textos.resultados.despedidas).toHaveLength(4);
+  it('Las despedidas son cuatro en cada idioma, también las de la siesta', () => {
+    for (const textos of [es, en, pt]) {
+      expect(textos.resultados.despedidas).toHaveLength(4);
+      expect(textos.resultados.despedidasSiesta).toHaveLength(4);
+    }
+  });
+
+  it('Las despedidas de la siesta no hablan de mañana ni de la noche', () => {
+    for (const textos of [es, en, pt]) {
+      for (const frase of textos.resultados.despedidasSiesta) {
+        expect(frase).not.toMatch(/mañana|noche|tomorrow|night|amanhã|noite/i);
+      }
+    }
   });
 
   it('La marca no se traduce', () => {

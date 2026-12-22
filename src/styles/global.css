@@ -311,21 +311,11 @@ body:has(.avisos .aviso-barra:not([hidden])) {
   line-height: 1;
   letter-spacing: -0.01em;
 }
-.definicion {
-  margin: 0.4rem 0 0;
-  max-width: 36rem;
+.lema {
+  margin: 0.35rem 0 0;
   color: var(--texto-suave);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-.definicion-silabas {
-  letter-spacing: 0.06em;
-}
-.definicion-cat {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.1em;
-  color: var(--acento);
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .idiomas ul,
@@ -386,54 +376,61 @@ body:has(.avisos .aviso-barra:not([hidden])) {
 .menu-principal a[aria-current='true'] {
   color: var(--texto);
   font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: var(--acento);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.55em;
 }
 
-/* ── Pestañas de las calculadoras (subrayadas) ─────────────────────────── */
+/* ── Pestañas de la calculadora: control segmentado ───────────────────
+   Distinto del menú principal: una cápsula con fondo propio y la opción
+   activa rellena. */
 .pestanas {
-  margin-block: 1.25rem 0;
+  margin-block: 2rem 0;
   view-transition-name: pestanas;
+}
+.pestanas-titulo {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
 }
 .pestanas ul {
   display: grid;
   /* 4 columnas en un celular; 2 si el texto está ampliado. */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.6rem), 1fr));
-  gap: 0 0.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.4rem), 1fr));
+  gap: 0.25rem;
   list-style: none;
   margin: 0;
-  padding: 0;
-  border-bottom: 1px solid var(--linea);
+  padding: 0.3rem;
+  border: 1px solid var(--linea);
+  border-radius: 1.1rem;
+  background: var(--superficie);
 }
 .pestanas a {
-  position: relative;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   height: 100%;
   min-height: 3rem;
-  padding: 0.5rem 0.15rem 0.65rem;
+  padding: 0.45rem 0.3rem;
+  border-radius: 0.8rem;
   text-align: center;
   font-size: 0.85rem;
-  line-height: 1.25;
+  line-height: 1.2;
   color: var(--texto-suave);
   text-decoration: none;
-  transition: color var(--dur) var(--curva);
+  transition:
+    color var(--dur) var(--curva),
+    background-color var(--dur) var(--curva);
 }
 .pestanas a:hover {
   color: var(--texto);
+  background: rgb(236 234 223 / 0.06);
 }
 .pestanas a[aria-current='page'] {
-  color: var(--texto);
-  font-weight: 650;
-}
-.pestanas a[aria-current='page']::after {
-  content: '';
-  position: absolute;
-  left: 15%;
-  right: 15%;
-  bottom: -1px;
-  height: 2px;
-  border-radius: 2px;
   background: var(--acento);
+  color: var(--fondo);
+  font-weight: 650;
 }
 @media (min-width: 30rem) {
   .pestanas a {
@@ -1212,7 +1209,12 @@ td {
   margin-top: 2rem;
 }
 
-/* ── Videos (solo cargan al tocarlos) ──────────────────────────────────── */
+/* ── Videos (solo cargan al tocarlos) ──────────────────────────────────
+   Cada tarjeta tiene un dibujo propio según el tipo y un botón visible
+   "Reproducir". Al tocarla, se cambia por el reproductor en 16:9. */
+html {
+  scroll-behavior: smooth;
+}
 .videos {
   display: grid;
   gap: 1.25rem;
@@ -1227,25 +1229,28 @@ td {
 }
 .video-marco {
   position: relative;
-  aspect-ratio: 16 / 9;
   border: 1px solid var(--linea);
   border-radius: var(--radio);
   overflow: hidden;
   background:
-    radial-gradient(80% 90% at 80% 0%, rgb(226 216 108 / 0.12), transparent 60%),
-    radial-gradient(60% 70% at 0% 100%, rgb(156 195 210 / 0.12), transparent 70%),
+    radial-gradient(70% 90% at 100% 0%, rgb(226 216 108 / 0.1), transparent 65%),
+    radial-gradient(60% 80% at 0% 100%, rgb(156 195 210 / 0.08), transparent 70%),
     var(--superficie);
+  transition: border-color var(--dur) var(--curva);
+}
+.video-marco:hover {
+  border-color: var(--acento);
+}
+.video-marco:has(iframe) {
+  aspect-ratio: 16 / 9;
 }
 .video-boton {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: flex-start;
-  gap: 0.25rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
   width: 100%;
-  padding: 1rem;
+  padding: 1rem 1rem 1.1rem 1.15rem;
   border: 0;
   background: none;
   color: var(--texto);
@@ -1253,29 +1258,63 @@ td {
   text-align: left;
   cursor: pointer;
 }
-.video-play {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  display: grid;
-  place-items: center;
-  width: 3rem;
-  height: 3rem;
-  border: 1px solid var(--acento);
-  border-radius: 50%;
-  color: var(--acento);
+.video-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  min-width: 0;
 }
-.video-boton:hover .video-play {
-  background: rgb(226 216 108 / 0.12);
+.video-duracion {
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--texto-suave);
 }
 .video-titulo {
   font-family: var(--serif);
-  font-size: 1.35rem;
-  line-height: 1.2;
+  font-size: 1.45rem;
+  line-height: 1.15;
 }
 .video-meta {
   font-size: 0.85rem;
   color: var(--texto-suave);
+}
+.video-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--acento);
+  color: var(--fondo);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.video-boton:hover .video-play {
+  background: #ece48e;
+}
+.video-dibujo {
+  width: clamp(4.5rem, 24vw, 6.5rem);
+  height: auto;
+  fill: none;
+  stroke: var(--acento-2);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.video-dibujo .d-acento {
+  stroke: var(--acento);
+}
+.video-dibujo .d-punto {
+  fill: var(--acento);
+  stroke: none;
+}
+.video-dibujo .d-guiones {
+  stroke-dasharray: 4 5;
 }
 .video-marco iframe {
   position: absolute;
@@ -1288,6 +1327,46 @@ td {
   margin: 0.4rem 0 0;
   font-size: 0.85rem;
   color: var(--texto-suave);
+}
+
+/* Índice de "Meditaciones y sonidos" */
+.indice {
+  margin: 0 0 1rem;
+}
+.indice-titulo {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+.indice ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.indice a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  background: var(--superficie);
+  color: var(--texto);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.indice a:hover {
+  border-color: var(--acento);
+}
+.indice-cantidad {
+  color: var(--texto-suave);
+}
+.grupo-videos {
+  scroll-margin-top: 1rem;
 }
 
 /* ── Pie de página ──────────────────────────────────────────────────────── */

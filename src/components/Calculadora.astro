@@ -121,7 +121,8 @@ const datos = {
     valorLatencia: tx.latencia.valorTexto,
     valorLatenciaUno: tx.latencia.valorTextoUno,
     siestas: tx.resultados.siestas,
-    despedidas: tx.resultados.despedidas,
+    // La siesta tiene sus propias despedidas (nada de "mañana será otro día").
+    despedidas: pestana === 'siesta' ? tx.resultados.despedidasSiesta : tx.resultados.despedidas,
     copiado: tx.resultados.copiado,
     compartirTitulo: tx.resultados.compartirTitulo,
     titulo: c.resultados,
