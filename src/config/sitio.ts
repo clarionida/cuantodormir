@@ -87,15 +87,15 @@ export const sitio = {
     clave: '6ce26cb303bfb8f7252c1bf1a2edab5f',
   },
 
-  // ── Analítica opcional (apagada) ───────────────────────────────────────────
+  // ── Analítica opcional ──────────────────────────────────────────────────────
   // Ninguna de estas opciones usa cookies.
   //  · Cloudflare Web Analytics: proveedor 'cloudflare' + cloudflareToken.
   //  · GoatCounter: proveedor 'goatcounter' + goatcounterCodigo
   //    (el subdominio de <codigo>.goatcounter.com).
   // null = no se carga ningún script de medición.
   analitica: {
-    proveedor: null as null | 'cloudflare' | 'goatcounter',
-    cloudflareToken: '',
+    proveedor: 'cloudflare' as null | 'cloudflare' | 'goatcounter',
+    cloudflareToken: 'ddada69e7fb44764b10f1cc5ec3e7abd',
     goatcounterCodigo: '',
   },
 

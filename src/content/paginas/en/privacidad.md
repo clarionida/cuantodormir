@@ -1,14 +1,14 @@
 ---
 titulo: "Privacy"
 metaTitulo: "Privacy | cuánto dormir"
-descripcion: "cuánto dormir doesn’t use cookies, trackers or ads. Your data stays on your device. We explain it all in plain language."
+descripcion: "cuánto dormir doesn’t use cookies or ads, and doesn’t follow you across sites. Your choices stay on your device. We explain it in plain language."
 intro: "The short version: what you do here stays with you."
 ---
 
 ## What we don’t do
 
 - We don’t use cookies.
-- We don’t use third-party trackers or show ads.
+- We don’t use trackers that follow you across sites, and we don’t show ads.
 - We don’t ask for your location, your name or your email.
 - We don’t load fonts or any other resources from Google: everything comes from this same site.
 
@@ -32,7 +32,7 @@ If you decide to buy me a tea, the payment happens on Stripe’s page, which ope
 
 ## Analytics
 
-Right now we don’t measure visits. If we ever do, it will be with a tool that doesn’t use cookies or follow you from site to site (such as Cloudflare Web Analytics or GoatCounter), and we’ll say so here.
+We count visits with Cloudflare Web Analytics, to know how many people use the site and which pages help them most. It doesn’t use cookies or follow you across sites, and it doesn’t know who you are: it only records general details of each visit, such as the page you open, the country and the type of browser or device. We only ever see totals, never individuals.
 
 ## Contact
 

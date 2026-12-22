@@ -1,14 +1,14 @@
 ---
 titulo: "Privacidad"
 metaTitulo: "Privacidad | cuánto dormir"
-descripcion: "cuánto dormir no usa cookies, ni rastreadores, ni anuncios. Tus datos se quedan en tu dispositivo. Te lo contamos en lenguaje sencillo."
+descripcion: "cuánto dormir no usa cookies ni anuncios, y no te sigue entre sitios. Lo que eliges se queda en tu dispositivo. Te lo contamos en lenguaje sencillo."
 intro: "La versión corta: lo que haces aquí se queda contigo."
 ---
 
 ## Lo que no hacemos
 
 - No usamos cookies.
-- No usamos rastreadores de terceros ni mostramos anuncios.
+- No usamos rastreadores que te sigan entre sitios ni mostramos anuncios.
 - No pedimos tu ubicación, ni tu nombre, ni tu correo.
 - No cargamos fuentes ni otros recursos desde Google: todo viene de este mismo sitio.
 
@@ -32,7 +32,7 @@ Si decides invitarnos un té, el pago se hace en la página de Stripe, que abre 
 
 ## Estadísticas
 
-Hoy no medimos visitas. Si algún día lo hacemos, será con una herramienta que no usa cookies ni te sigue entre sitios (como Cloudflare Web Analytics o GoatCounter), y lo diremos aquí.
+Contamos las visitas con Cloudflare Web Analytics, para saber cuántas personas usan el sitio y qué páginas les sirven más. No usa cookies ni te sigue entre sitios, y no sabe quién eres: solo registra datos generales de cada visita, como la página que abres, el país y el tipo de navegador o dispositivo. Lo vemos solo como totales, nunca por persona.
 
 ## Contacto
 
