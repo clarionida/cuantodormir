@@ -14,7 +14,7 @@ intro: "A versão curta: o que você faz aqui fica com você."
 
 ## O que fica salvo no seu dispositivo
 
-Para você não ter que escolher a mesma coisa toda noite, salvamos no seu navegador (com `localStorage`) o tempo que você leva para pegar no sono, a duração do seu ciclo se você a ajustou, os últimos horários que você escolheu e o idioma que prefere. Tudo isso fica no seu dispositivo: não chega até nós nem a mais ninguém. Você pode apagar esses dados quando quiser nas configurações do seu navegador, limpando os dados deste site.
+Para você não ter que escolher a mesma coisa toda noite, salvamos no seu navegador (com `localStorage`) o tempo que você leva para pegar no sono, a duração do seu ciclo se você a ajustou, os últimos horários que você escolheu, o idioma que prefere, quantas vezes você calculou e quando mostramos o convite para apoiar o site (para não repeti-lo mais de uma vez a cada três meses). Tudo isso fica no seu dispositivo: não chega até nós nem a mais ninguém. Você pode apagar esses dados quando quiser nas configurações do seu navegador, limpando os dados deste site.
 
 Quando você calcula, os dados também aparecem no endereço da página (por exemplo `/pt/?despertar=08:00&latencia=15`). Assim você pode voltar, recarregar ou compartilhar o resultado. Eles só são compartilhados se você compartilhar o link.
 

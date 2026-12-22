@@ -14,7 +14,7 @@ intro: "La versión corta: lo que haces aquí se queda contigo."
 
 ## Lo que se guarda en tu dispositivo
 
-Para que no tengas que elegir lo mismo cada noche, guardamos en tu navegador (con `localStorage`) el tiempo que tardas en dormirte, la duración de tu ciclo si la ajustaste, las últimas horas que elegiste y el idioma que prefieres. Todo eso se queda en tu dispositivo: no nos llega a nosotros ni a nadie más. Puedes borrarlo cuando quieras desde la configuración de tu navegador, borrando los datos de este sitio.
+Para que no tengas que elegir lo mismo cada noche, guardamos en tu navegador (con `localStorage`) el tiempo que tardas en dormirte, la duración de tu ciclo si la ajustaste, las últimas horas que elegiste, el idioma que prefieres, cuántas veces has calculado y cuándo te mostramos la invitación a apoyar el sitio (para no repetirla más de una vez cada tres meses). Todo eso se queda en tu dispositivo: no nos llega a nosotros ni a nadie más. Puedes borrarlo cuando quieras desde la configuración de tu navegador, borrando los datos de este sitio.
 
 Cuando calculas, los datos también aparecen en la dirección de la página (por ejemplo `/?despertar=08:00&latencia=15`). Así puedes volver atrás, recargar o compartir el resultado. Solo se comparten si tú compartes el enlace.
 

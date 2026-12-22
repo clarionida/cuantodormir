@@ -3,6 +3,7 @@
 // El contenido está en src/content/paginas/<idioma>/<archivo>.md
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import Donacion from './Donacion.astro';
 import { sitio } from '../config/sitio';
 import { alternativasDe, t, type ClavePagina } from '../i18n/rutas';
 import type { Idioma } from '../lib/hora';
@@ -65,6 +66,14 @@ const redes = [
               </li>
             ))}
           </ul>
+        )
+      }
+      {
+        clave === 'acerca' && (
+          <section class="acerca-sostener" aria-labelledby="como-se-sostiene">
+            <h2 id="como-se-sostiene">{tx.donacion.acercaTitulo}</h2>
+            <Donacion idioma={idioma} texto={tx.donacion.acercaTexto} />
+          </section>
         )
       }
     </div>

@@ -145,7 +145,14 @@
   },
   "donacion": {
     "texto": "Did this help you rest? This little corner is free and ad-free. If you feel like it, you can buy me a tea.",
-    "boton": "Buy me a tea"
+    "boton": "Buy me a tea",
+    "tarjeta": {
+      "antetitulo": "An ad-free corner",
+      "texto": "You’ve worked out your sleep times with cuánto dormir {x} times. It’s free and will stay that way: no ads, no fees, no sign-up and no tracking. If it’s kept you company, you can buy me a tea.",
+      "cerrar": "Not now"
+    },
+    "acercaTitulo": "How cuánto dormir keeps going",
+    "acercaTexto": "Using cuánto dormir is free and will stay that way: no ads, no fees, no sign-up and no tracking. We make it with care at Clariónida. If it’s helped you and you’d like to support it, you can buy us a tea."
   },
   "menu": {
     "guia": "Guide",

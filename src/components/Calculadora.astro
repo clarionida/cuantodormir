@@ -105,6 +105,7 @@ const datos = {
     latenciaMax: cfg.latenciaMaxima,
     hora: horaPorDefecto,
     minutosRecalcular: cfg.minutosParaRecalcular,
+    invitacion: sitio.donacion,
   },
   t: {
     relojPlural: tx.relojPlural,
@@ -127,6 +128,7 @@ const datos = {
     compartirTitulo: tx.resultados.compartirTitulo,
     titulo: c.resultados,
     unidad: tx.latencia.unidad,
+    invitacion: tx.donacion.tarjeta.texto,
   },
 };
 
@@ -322,9 +324,22 @@ const esquemas = [
         )
       }
 
-      <div class="donacion-linea">
+      <div class="donacion-linea" data-donacion-linea>
         <Donacion idioma={idioma} />
       </div>
+
+      {/* Invitación ocasional: oculta; el script la muestra en el 10.º cálculo,
+          solo de día y como máximo una vez cada 90 días (ver sitio.ts). */}
+      <aside class="invitacion" data-invitacion hidden aria-labelledby={`invitacion-${pestana}`}>
+        <p class="invitacion-ante" id={`invitacion-${pestana}`}>{tx.donacion.tarjeta.antetitulo}</p>
+        <p class="invitacion-texto" data-invitacion-texto></p>
+        <div class="invitacion-acciones">
+          <a class="boton" href={sitio.enlaces.donacion} target="_blank" rel="noopener">
+            {tx.donacion.boton}<span class="sr-only"> {tx.pie.nuevaPestana}</span>
+          </a>
+          <button type="button" class="boton boton--sutil" data-invitacion-cerrar>{tx.donacion.tarjeta.cerrar}</button>
+        </div>
+      </aside>
     </section>
 
     <div class="sr-only" aria-live="polite" data-anuncio></div>

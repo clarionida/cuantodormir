@@ -145,7 +145,14 @@
   },
   "donacion": {
     "texto": "Isso te ajudou a descansar? Este cantinho é gratuito e sem anúncios. Se tiver vontade, você pode me pagar um chá.",
-    "boton": "Me paga um chá"
+    "boton": "Me paga um chá",
+    "tarjeta": {
+      "antetitulo": "Um cantinho sem anúncios",
+      "texto": "Você já calculou seus horários aqui {x} vezes. O cuánto dormir é gratuito e vai continuar assim: sem anúncios, sem cobranças, sem cadastro e sem rastreamento. Se ele tem te acompanhado, você pode me oferecer um chá.",
+      "cerrar": "Agora não"
+    },
+    "acercaTitulo": "Como o cuánto dormir se mantém",
+    "acercaTexto": "O cuánto dormir é gratuito e vai continuar assim: sem anúncios, sem cobranças, sem cadastro e sem rastreamento. Fazemos com carinho na Clariónida. Se ele te ajudou e você quiser apoiar, pode nos oferecer um chá."
   },
   "menu": {
     "guia": "Guia",
