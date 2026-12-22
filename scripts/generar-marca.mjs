@@ -89,40 +89,74 @@ function logoSvg() {
 
 // ── Imagen para compartir (1200 × 630) ──────────────────────────────────────
 // Bosque de noche con algunas luciérnagas: puntos cálidos con un halo suave.
-function luciernagas(ancho, alto, cantidad, semilla = 11) {
+// Nunca caen sobre el texto ni se enciman entre sí.
+const DISTANCIA_MINIMA = 80;
+
+/**
+ * Coloca `cantidad` luciérnagas fuera de la caja `libre` (la zona del texto)
+ * y a más de DISTANCIA_MINIMA entre sí. Devuelve las posiciones, para poder
+ * comprobarlas, y el SVG.
+ */
+function luciernagas(ancho, alto, cantidad, libre, semilla = 11) {
   // Generador pseudoaleatorio fijo: siempre quedan en el mismo lugar.
   let s = semilla;
   const azar = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
-  let salida = '';
-  for (let i = 0; i < cantidad; i++) {
-    const x = (azar() * ancho).toFixed(1);
-    const y = (alto * 0.35 + azar() * alto * 0.65).toFixed(1);
-    const r = (1.2 + azar() * 1.6).toFixed(2);
-    const o = (0.35 + azar() * 0.5).toFixed(2);
-    salida += `<circle cx="${x}" cy="${y}" r="${(r * 5).toFixed(1)}" fill="url(#halo)" opacity="${o}"/>`;
-    salida += `<circle cx="${x}" cy="${y}" r="${r}" fill="${ACENTO}" opacity="${o}"/>`;
+  const margen = 24;
+  const puntos = [];
+  for (let intento = 0; puntos.length < cantidad && intento < 5000; intento++) {
+    const x = margen + azar() * (ancho - 2 * margen);
+    const y = margen + azar() * (alto - 2 * margen);
+    const sobreTexto = x > libre.x1 && x < libre.x2 && y > libre.y1 && y < libre.y2;
+    if (sobreTexto) continue;
+    if (puntos.some((p) => Math.hypot(p.x - x, p.y - y) < DISTANCIA_MINIMA)) continue;
+    // Pocas grandes y brillantes; la mayoría pequeñas y tenues (profundidad).
+    const cerca = azar() < 0.35;
+    const r = cerca ? 3 + azar() * 1 : 1.6 + azar() * 0.8;
+    const o = cerca ? 0.85 + azar() * 0.15 : 0.45 + azar() * 0.3;
+    puntos.push({ x, y, r, o });
   }
-  return salida;
+  const svg = puntos
+    .map(
+      ({ x, y, r, o }) =>
+        `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r * 5).toFixed(1)}" fill="url(#halo)" opacity="${o.toFixed(2)}"/>` +
+        `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${ACENTO}" opacity="${o.toFixed(2)}"/>`,
+    )
+    .join('');
+  return { puntos, svg };
 }
 
 function ogSvg() {
   const nombre = textoEnTrazo('cuánto dormir', 0, 0, 132);
   const lema = textoEnTrazo('Calcula tus ciclos de sueño en segundos.', 0, 0, 54);
   const x = 110;
-  return Buffer.from(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">` +
-      `<defs>` +
-      `<radialGradient id="claro" cx="0.78" cy="0.05" r="0.85"><stop offset="0" stop-color="#1F3329"/><stop offset="0.6" stop-color="#132019"/><stop offset="1" stop-color="${FONDO}"/></radialGradient>` +
-      `<radialGradient id="halo"><stop offset="0" stop-color="${ACENTO}" stop-opacity="0.45"/><stop offset="1" stop-color="${ACENTO}" stop-opacity="0"/></radialGradient>` +
-      `</defs>` +
-      `<rect width="1200" height="630" fill="url(#claro)"/>` +
-      luciernagas(1200, 630, 26) +
-      `<g transform="translate(${x} 92) scale(2.6)">${simboloSvg(ACENTO)}</g>` +
-      `<g transform="translate(${x} 318)"><path d="${nombre.d}" fill="${TEXTO}"/></g>` +
-      `<line x1="${x}" y1="380" x2="${x + 560}" y2="380" stroke="${LINEA}" stroke-width="2"/>` +
-      `<g transform="translate(${x} 460)"><path d="${lema.d}" fill="${NIEBLA}"/></g>` +
-      `</svg>`,
-  );
+  // Bloque luna + nombre + frase, centrado en vertical (sin línea divisoria).
+  const ySimbolo = 132;
+  const yNombre = 358;
+  const yLema = 462;
+  const libre = {
+    x1: x - 40,
+    x2: x + Math.max(nombre.ancho, lema.ancho) + 40,
+    y1: ySimbolo - 40,
+    y2: yLema + 30,
+  };
+  const { puntos, svg } = luciernagas(1200, 630, 16, libre);
+  return {
+    libre,
+    puntos,
+    imagen: Buffer.from(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">` +
+        `<defs>` +
+        `<radialGradient id="claro" cx="0.78" cy="0.05" r="0.85"><stop offset="0" stop-color="#1F3329"/><stop offset="0.6" stop-color="#132019"/><stop offset="1" stop-color="${FONDO}"/></radialGradient>` +
+        `<radialGradient id="halo"><stop offset="0" stop-color="${ACENTO}" stop-opacity="0.45"/><stop offset="1" stop-color="${ACENTO}" stop-opacity="0"/></radialGradient>` +
+        `</defs>` +
+        `<rect width="1200" height="630" fill="url(#claro)"/>` +
+        svg +
+        `<g transform="translate(${x} ${ySimbolo}) scale(2.6)">${simboloSvg(ACENTO)}</g>` +
+        `<g transform="translate(${x} ${yNombre})"><path d="${nombre.d}" fill="${TEXTO}"/></g>` +
+        `<g transform="translate(${x} ${yLema})"><path d="${lema.d}" fill="${NIEBLA}"/></g>` +
+        `</svg>`,
+    ),
+  };
 }
 
 await writeFile(publico('logo.svg'), logoSvg());
@@ -132,6 +166,15 @@ await png(icono(192, { escala: 0.78, redondeo: 40 }), 'icon-192.png', 192);
 await png(icono(512, { escala: 0.78, redondeo: 108 }), 'icon-512.png', 512);
 // Ícono "maskable": el símbolo dentro de la zona segura (círculo del 80 %).
 await png(icono(512, { escala: 0.56 }), 'icon-maskable-512.png', 512);
-await sharp(ogSvg()).png({ compressionLevel: 9 }).toFile(publico('og-image.png'));
+const og = ogSvg();
+// Comprobación: ninguna luciérnaga sobre el texto ni encimada con otra.
+for (const [i, p] of og.puntos.entries()) {
+  const { x1, x2, y1, y2 } = og.libre;
+  if (p.x > x1 && p.x < x2 && p.y > y1 && p.y < y2) throw new Error('Luciérnaga sobre el texto');
+  for (const q of og.puntos.slice(i + 1)) {
+    if (Math.hypot(p.x - q.x, p.y - q.y) < DISTANCIA_MINIMA) throw new Error('Luciérnagas encimadas');
+  }
+}
+await sharp(og.imagen).png({ compressionLevel: 9 }).toFile(publico('og-image.png'));
 
 console.log(`Marca generada (${SIMBOLO.viewBox}): logo.svg, favicon.ico, íconos y og-image.png`);
