@@ -23,8 +23,9 @@ export const sitio = {
 
   // ── Enlaces ────────────────────────────────────────────────────────────────
   enlaces: {
-    // Linktree con todas las redes. Siempre visible en el pie y en "Acerca".
-    linktree: 'https://linktr.ee/clarionida',
+    // Página con todos los enlaces y redes de Clariónida.
+    // Siempre visible en el pie y en "Acerca".
+    todos: 'https://clarionida.com/enlaces/',
 
     // Enlace de donación de Stripe ("Invitar un té").
     donacion: 'https://donate.stripe.com/bJeeVfgHU7Npa1A59ocAo00',
