@@ -2,7 +2,7 @@
 titulo: "¿Cuántas horas necesitas dormir según tu edad?"
 descripcion: "Las personas adultas necesitan 7 horas o más por noche. Aquí tienes los rangos orientativos por edad, desde recién nacidos hasta los 65 años o más."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 3
@@ -16,8 +16,6 @@ fuentes:
     url: "https://pubmed.ncbi.nlm.nih.gov/25979105/"
   - titulo: "Hirshkowitz y otros (2015). National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health 1(1):40–43."
     url: "https://pubmed.ncbi.nlm.nih.gov/29073412/"
-  - titulo: "Ohayon y otros (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan. Sleep 27(7):1255–1273."
-    url: ""
 ---
 
 Si eres una persona adulta, lo recomendado es dormir 7 horas o más por noche, de forma regular. En la infancia hacen falta más horas, y en la vejez el rango se acorta un poco. Son cifras orientativas: te dan un punto de partida, no una meta rígida.
@@ -54,9 +52,9 @@ No hace falta tomarlo con angustia. Una noche corta de vez en cuando le pasa a c
 
 No solo cambian las horas. También cambia la forma en que dormimos.
 
-En la infancia, la estructura del sueño es distinta y los ciclos son más cortos (Ohayon y otros, 2004). Por eso niñas y niños no duermen como una versión pequeña de las personas adultas.
+En la infancia, la estructura del sueño es distinta y los ciclos son más cortos. Por eso niñas y niños no duermen como una versión pequeña de las personas adultas.
 
-En la vida adulta, con los años, el mismo metaanálisis encontró varias tendencias (Ohayon y otros, 2004):
+En la vida adulta, con los años, el sueño suele cambiar así:
 
 - El tiempo total de sueño tiende a bajar.
 - El sueño profundo, también llamado de ondas lentas, ocupa una parte menor de la noche.

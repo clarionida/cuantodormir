@@ -2,20 +2,16 @@
 titulo: "Cuándo buscar ayuda profesional por tu sueño"
 descripcion: "Algunas señales indican que vale la pena platicar tu sueño con un profesional de la salud. Cuáles son y qué opciones existen, con calma."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 11
 calculadora: "despertar"
 esencial:
   - "Si dormir mal se vuelve habitual o afecta tu día, vale la pena platicarlo con un profesional."
-  - "Para el insomnio crónico, la guía de la AASM recomienda con fuerza la TCC-I."
+  - "Para el insomnio crónico, la terapia cognitivo-conductual (TCC-I) es una de las opciones con más respaldo."
   - "La calculadora ayuda a organizar horarios, pero no reemplaza a un profesional de la salud."
 fuentes:
-  - titulo: "Edinger y otros (2021). Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 17(2):255–262."
-    url: ""
-  - titulo: "Irish y otros (2015). The role of sleep hygiene in promoting public health: a review of empirical evidence. Sleep Medicine Reviews 22:23–36."
-    url: ""
   - titulo: "Watson y otros (2015). Recommended amount of sleep for a healthy adult (AASM y SRS). J Clin Sleep Med 11(6):591–592."
     url: "https://pubmed.ncbi.nlm.nih.gov/25979105/"
 ---
@@ -54,11 +50,11 @@ Si notas que te da mucho sueño cuando manejas, o que te cuesta mantener la aten
 
 ## Cuando el insomnio se vuelve crónico
 
-Cuando el insomnio se vuelve crónico, hay tratamientos con buen respaldo. La guía de la Academia Americana de Medicina del Sueño (AASM) para el insomnio crónico en personas adultas recomienda con fuerza la terapia cognitivo-conductual para el insomnio, conocida como TCC-I, en su versión de varios componentes (Edinger y otros, 2021).
+Cuando el insomnio se vuelve crónico, hay tratamientos con buen respaldo. Para el insomnio crónico en personas adultas, una de las opciones con más respaldo es la terapia cognitivo-conductual para el insomnio, conocida como TCC-I, en su versión de varios componentes.
 
-La misma guía también sugiere, como recomendación condicional, otras terapias: el control de estímulos, la restricción del tiempo en cama y la relajación (Edinger y otros, 2021). Estas terapias se hacen con profesionales, que las adaptan a cada persona.
+También existen otras terapias, como el control de estímulos, la restricción del tiempo en cama y la relajación. Estas terapias se hacen con profesionales, que las adaptan a cada persona.
 
-Y hay un punto que quita mucha culpa: la guía sugiere no usar la higiene del sueño como única terapia para el insomnio crónico (Edinger y otros, 2021). Es decir, si ya probaste a cuidar tus hábitos y no ha sido suficiente, no es que lo hayas hecho mal. Una revisión de 2015 llega a una idea parecida: los hábitos de sueño son un buen punto de partida, pero por sí solos no bastan para tratar el insomnio (Irish y otros, 2015).
+Y hay un punto que quita mucha culpa: la higiene del sueño, por sí sola, no suele bastar para tratar el insomnio crónico. Es decir, si ya probaste a cuidar tus hábitos y no ha sido suficiente, no es que lo hayas hecho mal. Los hábitos de sueño son un buen punto de partida, pero no reemplazan un tratamiento.
 
 Si quieres ver qué hábitos se suelen recomendar y qué tan respaldado está cada uno, lo contamos en [hábitos para dormir mejor](/guia/habitos-para-dormir-mejor/).
 

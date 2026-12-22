@@ -32,7 +32,7 @@ That’s why the calculator is an approximate guide. If you often wake up groggy
 
 ## Latency: the time it takes you to fall asleep
 
-By default we add 15 minutes, and you can change it to anything from 1 to 120 minutes. In the info bubble we mention that most people take between 10 and 20 minutes to fall asleep, that less than 5 minutes may be a sign of being very tired and that regularly taking more than 30 minutes may point to trouble falling asleep [SOURCE PENDING]. The value you choose is saved only on your device and is used in all four tabs.
+By default we add 15 minutes, and you can change it to anything from 1 to 120 minutes. In the info bubble we mention that most people take between 10 and 20 minutes to fall asleep, that less than 5 minutes may be a sign of being very tired and that regularly taking more than 30 minutes may point to trouble falling asleep. The value you choose is saved only on your device and is used in all four tabs.
 
 ## Naps
 
@@ -46,7 +46,7 @@ We suggest 10, 18 and 25 minutes, plus a full 90-minute cycle. In a study with y
 
 ## Limits
 
-- **It’s designed for adults.** In childhood, sleep cycles are shorter and sleep is structured differently (Ohayon et al., 2004 [LINK PENDING]). For children, follow their pediatrician’s guidance.
+- **It’s designed for adults.** In childhood, sleep cycles are shorter and sleep is structured differently. For children, follow their pediatrician’s guidance.
 - **It doesn’t know your body.** Your cycle may last more or less than 90 minutes, and it can change from one night to the next.
 - **It doesn’t replace a health professional.** If sleep is often hard for you, it’s worth talking it over with someone who can support you.
 - **Night work or rotating shifts:** the formula works at any hour, but sleeping during the day comes with its own challenges that a calculator can’t solve.
@@ -58,4 +58,3 @@ We suggest 10, 18 and 25 minutes, plus a full 90-minute cycle. In a study with y
 - Ultradian sleep cycles: frequency, duration, and associations with individual and environmental factors (2024). *Sleep Health* 10(1S):S52–S62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37914631/)
 - Brooks and Lack (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? *Sleep* 29(6):831–840. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16796222/)
 - Hilditch and McHill (2019). Sleep inertia: current insights. *Nature and Science of Sleep* 11:155–165. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31692489/)
-- Ohayon et al. (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep* 27(7):1255–1273. [LINK PENDING]
