@@ -19,7 +19,7 @@ if (!entrada) throw new Error(`Falta src/content/paginas/${idioma}/${archivo}.md
 const { Content } = await render(entrada);
 const { titulo, metaTitulo, descripcion, intro } = entrada.data;
 
-// En "Acerca": Linktree y las redes que tengan enlace en sitio.ts.
+// En "Acerca": la página de todos los enlaces y las redes que tengan enlace en sitio.ts.
 const nombresRedes: Record<string, string> = {
   instagram: 'Instagram',
   tiktok: 'TikTok',
@@ -32,7 +32,7 @@ const nombresRedes: Record<string, string> = {
   spotify: 'Spotify',
 };
 const redes = [
-  { nombre: 'Linktree', url: sitio.enlaces.linktree },
+  { nombre: `${tx.pie.todosLosEnlaces} · clarionida.com`, url: sitio.enlaces.todos },
   ...Object.entries(sitio.redes)
     .filter(([, url]) => url)
     .map(([clave, url]) => ({ nombre: nombresRedes[clave] ?? clave, url })),

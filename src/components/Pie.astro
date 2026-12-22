@@ -5,7 +5,6 @@ import {
   siBluesky,
   siFacebook,
   siInstagram,
-  siLinktree,
   siPinterest,
   siSpotify,
   siThreads,
@@ -26,7 +25,6 @@ const { idioma } = Astro.props;
 const tx = t(idioma);
 
 const iconos = {
-  linktree: siLinktree,
   instagram: siInstagram,
   tiktok: siTiktok,
   youtube: siYoutube,
@@ -38,13 +36,19 @@ const iconos = {
   spotify: siSpotify,
 } as const;
 
-// Linktree siempre; las demás redes solo si tienen enlace en sitio.ts.
+// Ícono de enlace (dos eslabones), de línea fina, para la página de todos los enlaces.
+const ICONO_ENLACE = 'M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5';
+
+// La página de todos los enlaces siempre; las redes solo si tienen enlace en sitio.ts.
 const redes = [
-  { clave: 'linktree' as const, url: sitio.enlaces.linktree },
+  { url: sitio.enlaces.todos, nombre: tx.pie.todosLosEnlaces, path: ICONO_ENLACE, trazo: true },
   ...Object.entries(sitio.redes)
     .filter(([, url]) => url)
-    .map(([clave, url]) => ({ clave: clave as keyof typeof iconos, url })),
-].map((r) => ({ ...r, icono: iconos[r.clave] }));
+    .map(([clave, url]) => {
+      const icono = iconos[clave as keyof typeof iconos];
+      return { url, nombre: icono.title, path: icono.path, trazo: false };
+    }),
+];
 
 const enlaces = [
   { href: ruta('guia', idioma), texto: tx.menu.guia },
@@ -78,10 +82,14 @@ const enlaces = [
               href={r.url}
               target="_blank"
               rel="noopener"
-              aria-label={`${r.icono.title} ${tx.pie.nuevaPestana}`}
+              aria-label={`${r.nombre} ${tx.pie.nuevaPestana}`}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path d={r.icono.path} />
+                {r.trazo ? (
+                  <path d={r.path} fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                ) : (
+                  <path d={r.path} />
+                )}
               </svg>
             </a>
           </li>

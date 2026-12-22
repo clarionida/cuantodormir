@@ -36,4 +36,4 @@ Hoy no medimos visitas. Si algún día lo hacemos, será con una herramienta que
 
 ## Contacto
 
-Puedes escribirnos por cualquiera de las redes que aparecen en nuestro [Linktree](https://linktr.ee/clarionida).
+Puedes escribirnos por cualquiera de las redes que aparecen en [clarionida.com/enlaces](https://clarionida.com/enlaces/).

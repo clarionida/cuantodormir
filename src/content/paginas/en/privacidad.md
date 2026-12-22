@@ -36,4 +36,4 @@ Right now we don’t measure visits. If we ever do, it will be with a tool that 
 
 ## Contact
 
-You can write to us through any of the social networks listed on our [Linktree](https://linktr.ee/clarionida).
+You can write to us through any of the social networks listed at [clarionida.com/enlaces](https://clarionida.com/enlaces/).

@@ -11,9 +11,9 @@ export function idiomaIso(idioma: Idioma): string {
   return IDIOMA_ISO[idioma];
 }
 
-/** Enlaces a redes: Linktree y las que tengan enlace en sitio.ts. */
+/** Enlaces a redes: la página de todos los enlaces y las redes con enlace en sitio.ts. */
 export function enlacesSociales(): string[] {
-  return [sitio.enlaces.linktree, ...Object.values(sitio.redes).filter((url) => url)];
+  return [sitio.enlaces.todos, ...Object.values(sitio.redes).filter((url) => url)];
 }
 
 export function esquemaOrganizacion() {
