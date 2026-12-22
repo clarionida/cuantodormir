@@ -1,14 +1,14 @@
 ---
 titulo: "Privacidade"
 metaTitulo: "Privacidade | cuánto dormir"
-descripcion: "O cuánto dormir não usa cookies, rastreadores nem anúncios. Seus dados ficam no seu dispositivo. Explicamos tudo em linguagem simples."
+descripcion: "O cuánto dormir não usa cookies nem anúncios, e não segue você entre sites. Suas escolhas ficam no seu dispositivo. Explicamos em linguagem simples."
 intro: "A versão curta: o que você faz aqui fica com você."
 ---
 
 ## O que não fazemos
 
 - Não usamos cookies.
-- Não usamos rastreadores de terceiros nem mostramos anúncios.
+- Não usamos rastreadores que sigam você entre sites nem mostramos anúncios.
 - Não pedimos sua localização, nem seu nome, nem seu e-mail.
 - Não carregamos fontes nem outros recursos do Google: tudo vem deste mesmo site.
 
@@ -32,7 +32,7 @@ Se você decidir me pagar um chá, o pagamento é feito na página da Stripe, qu
 
 ## Estatísticas
 
-Hoje não medimos visitas. Se um dia fizermos isso, será com uma ferramenta que não usa cookies nem segue você entre sites (como Cloudflare Web Analytics ou GoatCounter), e vamos contar aqui.
+Contamos as visitas com o Cloudflare Web Analytics, para saber quantas pessoas usam o site e quais páginas ajudam mais. Ele não usa cookies nem segue você entre sites, e não sabe quem você é: só registra dados gerais de cada visita, como a página que você abre, o país e o tipo de navegador ou dispositivo. Vemos apenas totais, nunca dados por pessoa.
 
 ## Contato
 

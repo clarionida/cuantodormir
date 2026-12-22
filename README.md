@@ -163,7 +163,7 @@ traduccionDe: "slug-es"     # solo en traducciones
 
 ## Configuración
 
-`src/config/sitio.ts` reúne todo lo configurable: dominio, enlaces (página de enlaces y donación), redes sociales (las vacías no se muestran), parámetros de la calculadora (ciclo, siestas, valores por defecto, límites), códigos de verificación de Google y Bing, IndexNow y analítica opcional sin cookies (Cloudflare Web Analytics o GoatCounter, apagada por defecto).
+`src/config/sitio.ts` reúne todo lo configurable: dominio, enlaces (página de enlaces y donación), redes sociales (las vacías no se muestran), parámetros de la calculadora (ciclo, siestas, valores por defecto, límites), códigos de verificación de Google y Bing, IndexNow y analítica sin cookies (Cloudflare Web Analytics o GoatCounter; `proveedor: null` la apaga).
 
 ## Uso sin conexión (PWA)
 
@@ -182,7 +182,7 @@ traduccionDe: "slug-es"     # solo en traducciones
 
 ## Privacidad
 
-Sin cookies, sin rastreadores de terceros, sin anuncios y sin fuentes externas. YouTube solo se carga desde `youtube-nocookie.com` y solo cuando la persona toca el video; antes se muestra una tarjeta propia, no la miniatura de YouTube. Nunca se pide la ubicación: se usa la hora del dispositivo.
+Sin cookies, sin anuncios y sin fuentes externas. Las visitas se cuentan con Cloudflare Web Analytics, que no usa cookies ni sigue a las personas entre sitios. YouTube solo se carga desde `youtube-nocookie.com` y solo cuando la persona toca el video; antes se muestra una tarjeta propia, no la miniatura de YouTube. Nunca se pide la ubicación: se usa la hora del dispositivo.
 
 ## Verificación automática
 
@@ -212,7 +212,7 @@ El dominio propio se declara en `public/CNAME` y en `site` de `astro.config.mjs`
 El código es libre de reutilizar (ver [Licencia](#licencia)); los textos y la marca no. Para publicar tu propia calculadora:
 
 1. Haz un fork o clona el repositorio.
-2. En `src/config/sitio.ts`, cambia el dominio, la marca, la autoría, los enlaces y las redes. Deja vacíos los códigos de verificación y apaga IndexNow hasta tener los tuyos.
+2. En `src/config/sitio.ts`, cambia el dominio, la marca, la autoría, los enlaces y las redes. Deja vacíos los códigos de verificación, apaga IndexNow y pon `analitica.proveedor` en `null` (o tu propio token) hasta tener los tuyos.
 3. Cambia el dominio en `public/CNAME` y en `site` de `astro.config.mjs`.
 4. Borra `public/6ce26cb303bfb8f7252c1bf1a2edab5f.txt` y genera tu propia clave de IndexNow (el nombre del archivo y su contenido deben coincidir con `indexNow.clave`).
 5. Reemplaza el símbolo en `src/marca/simbolo.mjs`, `public/favicon.svg` y `public/logo.svg`, y el nombre en `scripts/generar-marca.mjs`.
