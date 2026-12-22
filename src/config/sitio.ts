@@ -1,14 +1,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 //  CONFIGURACIÓN DE cuánto dormir
-//  Este es el único archivo que necesitas tocar para cambiar enlaces,
-//  redes, duraciones y códigos de verificación.
-//
-//  Cómo editarlo desde github.com:
-//  1. Abre este archivo en GitHub y toca el lápiz (✏️ "Edit this file").
-//  2. Cambia SOLO lo que está entre comillas '…' o los números.
-//     No borres comas, llaves { } ni corchetes [ ].
-//  3. Abajo, toca "Commit changes…" y luego otra vez "Commit changes".
-//     En unos minutos el sitio se publica solo.
+//  Datos del sitio en un solo lugar: dominio, enlaces, redes, parámetros de
+//  la calculadora, verificación de buscadores, IndexNow y analítica.
+//  Lo leen las plantillas, el núcleo de cálculo y los scripts de compilación.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const sitio = {
@@ -32,9 +26,8 @@ export const sitio = {
   },
 
   // ── Redes opcionales ───────────────────────────────────────────────────────
-  // Pega el enlace completo entre las comillas (por ejemplo
-  // 'https://www.instagram.com/clarionida/'). Las que queden vacías '' no
-  // aparecen en el sitio. Se muestran en este orden.
+  // URL completa de cada perfil. Las vacías ('') no se muestran.
+  // Aparecen en el pie en este orden, con íconos de simple-icons.
   redes: {
     instagram: 'https://www.instagram.com/clarionida/',
     tiktok: 'https://www.tiktok.com/@clarionida?lang=es',
@@ -77,7 +70,7 @@ export const sitio = {
   },
 
   // ── Verificación de buscadores ─────────────────────────────────────────────
-  // Pega aquí SOLO el código (el valor de content="…") que te den:
+  // Solo el valor del atributo content de cada meta etiqueta; vacío = sin etiqueta.
   verificacion: {
     // Google Search Console → método "Etiqueta HTML".
     google: '',
@@ -87,18 +80,19 @@ export const sitio = {
 
   // ── IndexNow (avisa a Bing de cada cambio) ─────────────────────────────────
   // La clave es pública por diseño; su archivo está en public/<clave>.txt.
-  // Cambia activo a true cuando el dominio ya abra bien con https.
+  // Con activo: true, el flujo de despliegue envía las URL del sitemap a
+  // IndexNow después de cada publicación (scripts/indexnow.mjs).
   indexNow: {
     activo: false,
     clave: '6ce26cb303bfb8f7252c1bf1a2edab5f',
   },
 
   // ── Analítica opcional (apagada) ───────────────────────────────────────────
-  // Ninguna de estas opciones usa cookies. Para activarla:
-  //  · Cloudflare Web Analytics: proveedor: 'cloudflare' y pega el token.
-  //  · GoatCounter: proveedor: 'goatcounter' y pega tu código
-  //    (lo que va antes de .goatcounter.com).
-  // Déjalo en null para no medir nada.
+  // Ninguna de estas opciones usa cookies.
+  //  · Cloudflare Web Analytics: proveedor 'cloudflare' + cloudflareToken.
+  //  · GoatCounter: proveedor 'goatcounter' + goatcounterCodigo
+  //    (el subdominio de <codigo>.goatcounter.com).
+  // null = no se carga ningún script de medición.
   analitica: {
     proveedor: null as null | 'cloudflare' | 'goatcounter',
     cloudflareToken: '',

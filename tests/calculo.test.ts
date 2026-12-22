@@ -1,5 +1,6 @@
-// Pruebas de los casos de la sección 3 del documento del proyecto.
-// Todas usan 15 minutos de latencia y ciclos de 90 minutos.
+// Pruebas del núcleo de cálculo: un caso de referencia por pestaña, cruces
+// de medianoche, horario de verano y formatos por idioma.
+// Salvo que se indique otra cosa, usan 15 minutos de latencia y ciclos de 90.
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import {
   horasDeSiesta,

@@ -1,6 +1,7 @@
 # Frequently asked questions in English.
-# Each question has a "pregunta" (question) and a "respuesta" (answer). In the answer you can use
-# links like this: [text](https://…) and separate paragraphs with a blank line.
+# Format: list of { pregunta (question), respuesta (answer) }. Answers support minimal
+# Markdown (links [text](url), **bold** and paragraphs separated by a blank line;
+# see src/lib/texto.ts).
 preguntas:
   - pregunta: "Why does the calculator use 90-minute cycles?"
     respuesta: |

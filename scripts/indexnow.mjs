@@ -1,6 +1,6 @@
-// Avisa a Bing (y a otros buscadores que usan IndexNow) de las páginas del
-// sitio después de cada publicación. Solo funciona si en src/config/sitio.ts
-// pusiste indexNow: { activo: true, … }. Si algo falla, no detiene nada.
+// Envía las URL del sitemap publicado a IndexNow (Bing y otros buscadores)
+// después de cada despliegue. Solo actúa si src/config/sitio.ts tiene
+// indexNow.activo = true. Los errores se registran pero no fallan el flujo.
 import { readFile } from 'node:fs/promises';
 
 const config = await readFile(new URL('../src/config/sitio.ts', import.meta.url), 'utf8');

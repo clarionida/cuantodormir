@@ -1,5 +1,5 @@
-// Configuración de Astro. No necesitas tocar este archivo:
-// los datos del sitio (dominio, enlaces, ciclos…) están en src/config/sitio.ts
+// Configuración de Astro (salida 100 % estática). Los datos del sitio
+// (dominio, enlaces, ciclos…) están en src/config/sitio.ts
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({

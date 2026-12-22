@@ -7,7 +7,7 @@ export function manifest(idioma: Idioma) {
   const tx = t(idioma);
   return {
     name: sitio.marca,
-    // Si en tu pantalla de inicio el nombre aparece cortado, cámbialo por 'dormir'.
+    // Algunos lanzadores recortan nombres de más de ~12 caracteres; 'dormir' es la alternativa corta.
     short_name: sitio.marca,
     description: tx.lema,
     lang: tx.htmlLang,
