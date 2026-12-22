@@ -32,7 +32,7 @@ Por isso a calculadora é um guia aproximado. Se você costuma acordar com a cab
 
 ## A latência: o tempo que você leva para pegar no sono
 
-Por padrão somamos 15 minutos, e você pode mudar esse valor de 1 a 120 minutos. No balão de informações, contamos que a maioria das pessoas leva entre 10 e 20 minutos para pegar no sono, que menos de 5 minutos pode ser sinal de muito cansaço e que levar mais de 30 minutos com frequência pode indicar dificuldade para adormecer [FONTE PENDENTE]. O valor que você escolher fica salvo só no seu dispositivo e é usado nas quatro abas.
+Por padrão somamos 15 minutos, e você pode mudar esse valor de 1 a 120 minutos. No balão de informações, contamos que a maioria das pessoas leva entre 10 e 20 minutos para pegar no sono, que menos de 5 minutos pode ser sinal de muito cansaço e que levar mais de 30 minutos com frequência pode indicar dificuldade para adormecer. O valor que você escolher fica salvo só no seu dispositivo e é usado nas quatro abas.
 
 ## As sonecas
 
@@ -46,7 +46,7 @@ Sugerimos 10, 18 e 25 minutos, e um ciclo completo de 90. Em um estudo com pesso
 
 ## Limites
 
-- **Foi pensada para pessoas adultas.** Na infância, os ciclos de sono são mais curtos e a estrutura do sono é diferente (Ohayon e colaboradores, 2004 [LINK PENDENTE]). Para crianças, siga as orientações do pediatra.
+- **Foi pensada para pessoas adultas.** Na infância, os ciclos de sono são mais curtos e a estrutura do sono é diferente. Para crianças, siga as orientações do pediatra.
 - **Não conhece o seu corpo.** Seu ciclo pode durar mais ou menos de 90 minutos, e pode mudar de uma noite para outra.
 - **Não substitui um profissional de saúde.** Se dormir costuma ser difícil para você, vale a pena conversar com alguém que possa acompanhar você.
 - **Trabalho noturno ou turnos variáveis:** a fórmula funciona em qualquer horário, mas dormir de dia tem suas próprias dificuldades, que uma calculadora não resolve.
@@ -58,4 +58,3 @@ Sugerimos 10, 18 e 25 minutos, e um ciclo completo de 90. Em um estudo com pesso
 - Ultradian sleep cycles: frequency, duration, and associations with individual and environmental factors (2024). *Sleep Health* 10(1S):S52–S62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37914631/)
 - Brooks e Lack (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? *Sleep* 29(6):831–840. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16796222/)
 - Hilditch e McHill (2019). Sleep inertia: current insights. *Nature and Science of Sleep* 11:155–165. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31692489/)
-- Ohayon e colaboradores (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep* 27(7):1255–1273. [LINK PENDENTE]

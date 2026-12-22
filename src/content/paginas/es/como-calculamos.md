@@ -32,7 +32,7 @@ Por eso la calculadora es una guía aproximada. Si sueles despertar con pesadez 
 
 ## La latencia: el tiempo que tardas en dormirte
 
-Por defecto sumamos 15 minutos, y puedes cambiarlo de 1 a 120 minutos. En la burbuja de información decimos que la mayoría de las personas tarda entre 10 y 20 minutos en dormirse, que menos de 5 minutos puede ser señal de mucho cansancio y que más de 30 minutos de forma habitual puede indicar dificultad para conciliar el sueño [FUENTE PENDIENTE]. El valor que elijas se guarda solo en tu dispositivo y se usa en las cuatro pestañas.
+Por defecto sumamos 15 minutos, y puedes cambiarlo de 1 a 120 minutos. En la burbuja de información decimos que la mayoría de las personas tarda entre 10 y 20 minutos en dormirse, que menos de 5 minutos puede ser señal de mucho cansancio y que más de 30 minutos de forma habitual puede indicar dificultad para conciliar el sueño. El valor que elijas se guarda solo en tu dispositivo y se usa en las cuatro pestañas.
 
 ## Las siestas
 
@@ -46,7 +46,7 @@ Sugerimos 10, 18 y 25 minutos, y un ciclo completo de 90. En un estudio con pers
 
 ## Límites
 
-- **Está pensada para personas adultas.** En la infancia los ciclos de sueño son más cortos y la estructura del sueño es distinta (Ohayon y otros, 2004 [ENLACE PENDIENTE]). Para niñas y niños, sigue las indicaciones de su pediatra.
+- **Está pensada para personas adultas.** En la infancia los ciclos de sueño son más cortos y la estructura del sueño es distinta. Para niñas y niños, sigue las indicaciones de su pediatra.
 - **No conoce tu cuerpo.** Tu ciclo puede durar más o menos de 90 minutos, y puede cambiar de una noche a otra.
 - **No reemplaza a un profesional de la salud.** Si dormir te cuesta seguido, vale la pena platicarlo con alguien que pueda acompañarte.
 - **Trabajo nocturno o turnos cambiantes:** la fórmula funciona a cualquier hora, pero dormir de día tiene sus propias dificultades que una calculadora no resuelve.
@@ -58,4 +58,3 @@ Sugerimos 10, 18 y 25 minutos, y un ciclo completo de 90. En un estudio con pers
 - Ultradian sleep cycles: frequency, duration, and associations with individual and environmental factors (2024). *Sleep Health* 10(1S):S52–S62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37914631/)
 - Brooks y Lack (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? *Sleep* 29(6):831–840. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16796222/)
 - Hilditch y McHill (2019). Sleep inertia: current insights. *Nature and Science of Sleep* 11:155–165. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31692489/)
-- Ohayon y otros (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep* 27(7):1255–1273. [ENLACE PENDIENTE]

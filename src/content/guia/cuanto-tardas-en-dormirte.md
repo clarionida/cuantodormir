@@ -2,7 +2,7 @@
 titulo: "¿Cuánto tardas en dormirte? Lo habitual y cuándo prestarle atención"
 descripcion: "Lo habitual es tardar unos minutos en dormirte. Te contamos por qué la calculadora suma ese tiempo, cómo cambiarlo y cuándo platicarlo."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 6
@@ -11,11 +11,7 @@ esencial:
   - "Lo habitual es tardar unos minutos en dormirte, y cambia de una noche a otra."
   - "La calculadora suma 15 minutos por defecto, y puedes elegir de 1 a 120."
   - "Si te cuesta dormirte casi todas las noches, vale la pena platicarlo con un profesional."
-fuentes:
-  - titulo: "Ohayon y otros (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan. Sleep 27(7):1255–1273."
-    url: ""
-  - titulo: "Edinger y otros (2021). Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med 17(2):255–262."
-    url: ""
+fuentes: []
 ---
 
 Lo más común es tardar unos minutos en dormirte: la mayoría de las personas tarda entre 10 y 20 minutos. Ese tiempo cambia de una noche a otra, y no pasa nada si hoy fue más rápido o más lento que ayer. Lo que conviene mirar es si tardar mucho se vuelve una costumbre.
@@ -38,7 +34,7 @@ Fíjate en la palabra «habitual». Una noche difícil la tiene cualquiera. Lo q
 
 ## Con la edad, suele tardar un poco más
 
-El sueño cambia a lo largo de la vida. En personas adultas sanas, con los años el tiempo para dormirse tiende a aumentar un poco, igual que los despertares durante la noche (Ohayon y otros, 2004).
+El sueño cambia a lo largo de la vida. En personas adultas sanas, con los años el tiempo para dormirse tiende a aumentar un poco, igual que los despertares durante la noche.
 
 Si notas que hoy te cuesta un poco más que hace algunos años, puede ser parte de ese cambio general. Aun así, si te preocupa, siempre puedes platicarlo con un profesional de la salud.
 
@@ -78,7 +74,7 @@ Si quieres entender toda la cuenta, con sus cuatro pestañas y sus límites, lo 
 
 Si tardar mucho en dormirte se vuelve lo de casi todas las noches, o si el cansancio te acompaña durante el día, vale la pena platicarlo con un profesional de la salud. No hace falta esperar a que sea grave para pedir orientación.
 
-Existen tratamientos para el insomnio que no son medicamentos. Para el insomnio crónico en personas adultas, una guía de la Academia Estadounidense de Medicina del Sueño recomienda con fuerza la terapia cognitivo-conductual para el insomnio, conocida como TCC-I (Edinger y otros, 2021 [ENLACE PENDIENTE]). La misma guía sugiere no usar la higiene del sueño como única terapia. Estas terapias se hacen con profesionales.
+Existen tratamientos para el insomnio que no son medicamentos. Para el insomnio crónico en personas adultas, una de las opciones con más respaldo es la terapia cognitivo-conductual para el insomnio, conocida como TCC-I. Los hábitos de sueño, por sí solos, no suelen bastar como tratamiento. Estas terapias se hacen con profesionales.
 
 Si quieres conocer algunas señales generales, las reunimos en [cuándo buscar ayuda profesional](/guia/cuando-buscar-ayuda-profesional/).
 

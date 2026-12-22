@@ -2,7 +2,7 @@
 titulo: "Cafeína y sueño: ¿a qué hora tomar el último café?"
 descripcion: "No hay una hora única para el último café. Un estudio vio que una dosis alta 6 horas antes de dormir aún quitó más de una hora de sueño."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 8
@@ -14,8 +14,6 @@ esencial:
 fuentes:
   - titulo: "Drake y otros (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. J Clin Sleep Med 9(11):1195–1200."
     url: "https://pubmed.ncbi.nlm.nih.gov/24235903/"
-  - titulo: "Irish y otros (2015). The role of sleep hygiene in promoting public health: a review of empirical evidence. Sleep Medicine Reviews 22:23–36."
-    url: ""
   - titulo: "Watson y otros (2015). Recommended amount of sleep for a healthy adult (AASM y SRS). J Clin Sleep Med 11(6):591–592."
     url: "https://pubmed.ncbi.nlm.nih.gov/25979105/"
 ---
@@ -64,7 +62,7 @@ La cafeína también aparece en el té, en muchos refrescos de cola, en las bebi
 
 ## Parte de un panorama más amplio
 
-Evitar la cafeína cerca de la hora de dormir es una de las recomendaciones clásicas de la llamada higiene del sueño. Una revisión de 2015 encontró que la evidencia de cada una de estas recomendaciones por separado es mixta, y que funcionan mejor como punto de partida que como solución única (Irish y otros, 2015). Si te interesa el resto de la lista, la tienes en nuestro artículo sobre [hábitos para dormir mejor](/guia/habitos-para-dormir-mejor/).
+Evitar la cafeína cerca de la hora de dormir es una de las recomendaciones clásicas de la llamada higiene del sueño. La evidencia de cada una de estas recomendaciones por separado es mixta, y funcionan mejor como punto de partida que como solución única. Si te interesa el resto de la lista, la tienes en nuestro artículo sobre [hábitos para dormir mejor](/guia/habitos-para-dormir-mejor/).
 
 ## Una prueba amable
 

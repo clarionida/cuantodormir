@@ -10,7 +10,7 @@ import { z } from 'astro/zod';
 
 const fuente = z.object({
   titulo: z.string(),
-  // Vacío ("") = enlace aún no disponible: la plantilla muestra [ENLACE PENDIENTE].
+  // Opcional: sin enlace, la plantilla muestra solo el título de la fuente.
   url: z.string().optional().default(''),
 });
 

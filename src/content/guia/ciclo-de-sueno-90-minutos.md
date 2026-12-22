@@ -2,7 +2,7 @@
 titulo: "¿Qué es un ciclo de sueño y por qué dura unos 90 minutos?"
 descripcion: "Un ciclo de sueño es una vuelta por sus fases: ligero, profundo y REM. Dura unos 90 minutos en promedio, aunque cambia de persona a persona."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 1
@@ -16,8 +16,6 @@ fuentes:
     url: "https://pubmed.ncbi.nlm.nih.gov/37914631/"
   - titulo: "Hilditch y McHill (2019). Sleep inertia: current insights. Nature and Science of Sleep 11:155–165."
     url: "https://pubmed.ncbi.nlm.nih.gov/31692489/"
-  - titulo: "Ohayon y otros (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan. Sleep 27(7):1255–1273."
-    url: ""
 ---
 
 Un ciclo de sueño es una vuelta completa por las fases del sueño: el sueño ligero, el profundo y el REM. Esa vuelta se repite varias veces a lo largo de la noche. Se dice que dura unos 90 minutos porque es un promedio fácil de usar, pero cada persona, y cada noche, tiene su propio ritmo.
@@ -54,7 +52,7 @@ La mediana es el valor del medio: la mitad de los ciclos duró menos y la otra m
 
 ## En la infancia, los ciclos son más cortos
 
-El sueño también cambia con la edad. En la infancia, la estructura del sueño es distinta y los ciclos son más cortos que en la vida adulta (Ohayon y otros, 2004).
+El sueño también cambia con la edad. En la infancia, la estructura del sueño es distinta y los ciclos son más cortos que en la vida adulta.
 
 Por eso esta calculadora está pensada para personas adultas. Si buscas orientación sobre el sueño de niñas y niños, lo mejor es platicarlo con su pediatra.
 

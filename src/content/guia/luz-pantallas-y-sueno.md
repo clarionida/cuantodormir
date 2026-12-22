@@ -2,7 +2,7 @@
 titulo: "Luz, pantallas y sueño: lo que se sabe y lo que no"
 descripcion: "La luz le habla a tu reloj biológico y las pantallas pueden quitarte el sueño. Lo que se sabe, lo que se debate y algunas ideas suaves para la noche."
 publicado: 2026-11-24
-actualizado: 2026-11-24
+actualizado: 2026-12-22
 autora: "Clariónida"
 revisado: true
 orden: 9
@@ -20,7 +20,7 @@ La luz es una de las señales más importantes que usa tu cuerpo para saber si e
 
 ## Por qué te contamos esto con cuidado
 
-En este sitio intentamos apoyar cada dato concreto en un estudio. Sobre luz y pantallas todavía no hemos elegido fuentes que podamos citar con la seguridad que nos gustaría. Por eso verás marcas de "fuente pendiente" en este texto, y por eso no vas a encontrar cifras.
+En este sitio intentamos apoyar cada dato concreto en un estudio. Sobre luz y pantallas todavía no hemos elegido fuentes que podamos citar con la seguridad que nos gustaría. Por eso este texto habla en términos generales y no vas a encontrar cifras.
 
 Preferimos decirte lo que sabemos de forma general, y contarte con honestidad lo que no, antes que darte números que no podemos respaldar.
 
@@ -73,6 +73,6 @@ Y si te cuesta dormirte después de usar pantallas, quizá te interese leer [cu�
 
 ## Lo que todavía no sabemos
 
-Hay muchas preguntas abiertas: cuánto influye la luz de las pantallas frente al contenido, si a todas las personas les afecta por igual y qué cambios ayudan de verdad en la vida diaria [FUENTE PENDIENTE]. Cuando tengamos fuentes sólidas para responderlas, actualizaremos este artículo.
+Hay muchas preguntas abiertas: cuánto influye la luz de las pantallas frente al contenido, si a todas las personas les afecta por igual y qué cambios ayudan de verdad en la vida diaria. Cuando tengamos fuentes sólidas para responderlas, actualizaremos este artículo.
 
 Mientras tanto, la idea más sencilla sigue en pie: escúchate. Si notas que cierto hábito con el celular te deja con menos sueño, puedes probar a cambiarlo, sin culpa y a tu ritmo.
